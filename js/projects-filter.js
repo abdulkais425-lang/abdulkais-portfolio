@@ -32,13 +32,17 @@
     }
 
     if (updateUrl && 'URLSearchParams' in window) {
-      const url = new URL(window.location.href);
-      if (category === 'all') {
-        url.searchParams.delete('category');
-      } else {
-        url.searchParams.set('category', category);
+      try {
+        const url = new URL(window.location.href);
+        if (category === 'all') {
+          url.searchParams.delete('category');
+        } else {
+          url.searchParams.set('category', category);
+        }
+        window.history.replaceState({}, '', url);
+      } catch {
+        // Ignore history restrictions under file://
       }
-      window.history.replaceState({}, '', url);
     }
   }
 
