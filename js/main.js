@@ -1,82 +1,14 @@
 /* ==========================================================================
-   ABDULKAIS Portfolio — Core Client Scripts
-   1. Two-state theme override synced with <meta name="color-scheme">
-   2. Native <dialog> mobile navigation drawer
-   3. Progressive scroll-reveal fallback for engines without view() timeline
+   ABDULKAIS Single-Page Portfolio — Client Interactivity
+   1. Mobile navigation <dialog>
+   2. Work gallery category filters
+   3. Project case-study quick-view <dialog> modal
+   4. Accessible contact form validation & Email / WhatsApp handoff
+   5. Progressive IntersectionObserver reveal fallback
    ========================================================================== */
 
 (() => {
-  const STORAGE_KEY = 'color-scheme';
-  const meta = document.querySelector('meta[name="color-scheme"]');
-  const toggleBtn = document.querySelector('[data-theme-toggle]');
-  const darkMql = window.matchMedia('(prefers-color-scheme: dark)');
-
-  function getSystemScheme() {
-    return darkMql.matches ? 'dark' : 'light';
-  }
-
-  function getStoredScheme() {
-    try {
-      const value = localStorage.getItem(STORAGE_KEY);
-      return value === 'light' || value === 'dark' ? value : null;
-    } catch {
-      return null;
-    }
-  }
-
-  function applyScheme(stored) {
-    if (!meta) return;
-    meta.content = stored ?? 'light dark';
-    if (toggleBtn) {
-      const effective = stored ?? getSystemScheme();
-      const nextLabel = effective === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
-      toggleBtn.setAttribute('aria-label', nextLabel);
-      const srText = toggleBtn.querySelector('[data-theme-label]');
-      if (srText) srText.textContent = nextLabel;
-    }
-  }
-
-  applyScheme(getStoredScheme());
-
-  if (toggleBtn) {
-    toggleBtn.addEventListener('click', () => {
-      const currentStored = getStoredScheme();
-      const rendered = currentStored ?? getSystemScheme();
-      const target = rendered === 'dark' ? 'light' : 'dark';
-      const system = getSystemScheme();
-
-      if (target === system) {
-        try {
-          localStorage.removeItem(STORAGE_KEY);
-        } catch {
-          // Ignore storage write restriction; still apply visually
-        }
-        applyScheme(null);
-      } else {
-        try {
-          localStorage.setItem(STORAGE_KEY, target);
-        } catch {
-          // Ignore storage write restriction; still apply visually
-        }
-        applyScheme(target);
-      }
-    });
-  }
-
-  // Sync across tabs without retroactively deleting stored user overrides on OS change
-  window.addEventListener('storage', (event) => {
-    if (event.key === STORAGE_KEY) {
-      applyScheme(getStoredScheme());
-    }
-  });
-
-  darkMql.addEventListener('change', () => {
-    if (!getStoredScheme()) {
-      applyScheme(null);
-    }
-  });
-
-  // Mobile Menu Native <dialog>
+  // 1. Mobile Navigation Drawer
   const menuDialog = document.getElementById('mobile-nav-dialog');
   const openMenuBtn = document.querySelector('[data-open-menu]');
   const closeMenuBtn = document.querySelector('[data-close-menu]');
@@ -90,51 +22,329 @@
       }
     });
 
-    if (closeMenuBtn) {
-      closeMenuBtn.addEventListener('click', () => {
-        if (typeof menuDialog.close === 'function') {
-          menuDialog.close();
-        } else {
-          menuDialog.removeAttribute('open');
+    const closeDrawer = () => {
+      if (typeof menuDialog.close === 'function') {
+        menuDialog.close();
+      } else {
+        menuDialog.removeAttribute('open');
+      }
+    };
+
+    if (closeMenuBtn) closeMenuBtn.addEventListener('click', closeDrawer);
+    menuDialog.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeDrawer));
+    menuDialog.addEventListener('click', (e) => {
+      if (e.target === menuDialog) closeDrawer();
+    });
+  }
+
+  // 2. Single-Page Work Category Filter & Load More Projects (First 6 -> All 19)
+  const filterBtns = Array.from(document.querySelectorAll('[data-filter-btn]'));
+  const workCards = Array.from(document.querySelectorAll('[data-work-cats]'));
+  const extraWorkCards = Array.from(document.querySelectorAll('[data-extra-work]'));
+  const loadMoreWorkBtn = document.getElementById('load-more-work');
+  const loadMoreWorkWrap = document.getElementById('work-load-more-wrap');
+  const filterStatus = document.getElementById('work-filter-status');
+  let activeWorkFilter = 'all';
+  let workExpanded = false;
+
+  const applyWorkView = (animateExtras = false) => {
+    let visible = 0;
+    workCards.forEach((card) => {
+      const cats = (card.dataset.workCats || '').split(',').map((s) => s.trim());
+      const matchesCat = activeWorkFilter === 'all' || cats.includes(activeWorkFilter);
+      const hiddenByLimit = activeWorkFilter === 'all' && !workExpanded && card.hasAttribute('data-extra-work');
+      const show = matchesCat && !hiddenByLimit;
+      card.hidden = !show;
+      if (show) {
+        card.classList.remove('reveal--io-pending');
+        card.classList.add('reveal--io-visible');
+        if (animateExtras && card.hasAttribute('data-extra-work')) {
+          card.classList.add('is-entering');
         }
+        visible += 1;
+      }
+    });
+
+    if (loadMoreWorkWrap) {
+      loadMoreWorkWrap.hidden = activeWorkFilter !== 'all' || !extraWorkCards.length;
+    }
+    if (loadMoreWorkBtn) {
+      loadMoreWorkBtn.setAttribute('aria-expanded', String(workExpanded));
+      loadMoreWorkBtn.textContent = workExpanded
+        ? 'Show Fewer Projects ↑'
+        : `Load More Projects (${extraWorkCards.length} more) ↓`;
+    }
+
+    if (filterStatus) {
+      if (activeWorkFilter === 'all' && !workExpanded) {
+        filterStatus.textContent = `Showing ${visible} of ${workCards.length} projects (click Load More below to view all).`;
+      } else {
+        const activeBtn = filterBtns.find((b) => (b.dataset.filterBtn || 'all') === activeWorkFilter);
+        const label = activeBtn ? activeBtn.textContent.trim() : 'All Work';
+        filterStatus.textContent = `Showing ${visible} ${visible === 1 ? 'project' : 'projects'} in ${label}.`;
+      }
+    }
+  };
+
+  if (filterBtns.length && workCards.length) {
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeWorkFilter = btn.dataset.filterBtn || 'all';
+        filterBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        applyWorkView(false);
+      });
+    });
+  }
+
+  if (loadMoreWorkBtn && extraWorkCards.length) {
+    loadMoreWorkBtn.addEventListener('click', () => {
+      workExpanded = !workExpanded;
+      applyWorkView(workExpanded);
+    });
+  }
+
+  // 2b. AI Video Showcase "Load More" Toggle (3 initially -> all 6 on click)
+  const loadMoreBtn = document.getElementById('load-more-ai-videos');
+  const extraVideos = Array.from(document.querySelectorAll('[data-extra-video]'));
+
+  if (loadMoreBtn && extraVideos.length) {
+    loadMoreBtn.addEventListener('click', () => {
+      const expanded = loadMoreBtn.getAttribute('aria-expanded') === 'true';
+      const nextExpanded = !expanded;
+      extraVideos.forEach((card, idx) => {
+        card.hidden = !nextExpanded;
+        if (nextExpanded) {
+          card.classList.add('is-entering');
+          card.style.animationDelay = `${idx * 70}ms`;
+        } else {
+          card.classList.remove('is-entering');
+        }
+      });
+      loadMoreBtn.setAttribute('aria-expanded', String(nextExpanded));
+      loadMoreBtn.textContent = nextExpanded
+        ? 'Show Fewer AI Videos ↑'
+        : `Load More AI Videos (${extraVideos.length} more) ↓`;
+    });
+  }
+
+  // 3. Project Case Study Quick-View <dialog> Modal
+  const caseModal = document.getElementById('case-study-modal');
+  const modalTitle = document.getElementById('modal-title');
+  const modalSector = document.getElementById('modal-sector');
+  const modalSummary = document.getElementById('modal-summary');
+  const modalContrib = document.getElementById('modal-contributions');
+  const modalTools = document.getElementById('modal-tools');
+  const modalLink = document.getElementById('modal-live-link');
+  const closeModalBtn = document.getElementById('modal-close-btn');
+
+  if (caseModal) {
+    document.querySelectorAll('[data-open-case]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('[data-case-title]');
+        if (!card) return;
+
+        if (modalTitle) modalTitle.textContent = card.dataset.caseTitle || '';
+        if (modalSector) modalSector.textContent = card.dataset.caseSector || '';
+        if (modalSummary) modalSummary.textContent = card.dataset.caseSummary || '';
+
+        if (modalContrib) {
+          modalContrib.innerHTML = '';
+          (card.dataset.caseContrib || '').split('|').filter(Boolean).forEach((item) => {
+            const li = document.createElement('li');
+            li.textContent = item.trim();
+            modalContrib.appendChild(li);
+          });
+        }
+
+        if (modalTools) {
+          modalTools.innerHTML = '';
+          (card.dataset.caseTools || '').split(',').filter(Boolean).forEach((tool) => {
+            const li = document.createElement('li');
+            li.className = 'chip';
+            li.textContent = tool.trim();
+            modalTools.appendChild(li);
+          });
+        }
+
+        if (modalLink) {
+          const url = (card.dataset.caseUrl || '').trim();
+          if (url) {
+            modalLink.href = url;
+            modalLink.hidden = false;
+          } else {
+            modalLink.hidden = true;
+          }
+        }
+
+        if (typeof caseModal.showModal === 'function') {
+          caseModal.showModal();
+        } else {
+          caseModal.setAttribute('open', '');
+        }
+      });
+    });
+
+    if (closeModalBtn) {
+      closeModalBtn.addEventListener('click', () => {
+        if (typeof caseModal.close === 'function') caseModal.close();
+        else caseModal.removeAttribute('open');
       });
     }
 
-    // Light-dismiss backdrop click fallback
-    menuDialog.addEventListener('click', (event) => {
-      if (event.target === menuDialog && typeof menuDialog.close === 'function') {
-        menuDialog.close();
+    caseModal.addEventListener('click', (e) => {
+      if (e.target === caseModal && typeof caseModal.close === 'function') {
+        caseModal.close();
       }
     });
   }
 
-  // Progressive IntersectionObserver fallback for Scroll-Driven Animations
-  const supportsViewTimeline =
-    typeof CSS !== 'undefined' &&
-    CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
+  // Quick-select "Free Homepage QC" in contact form when clicking QC CTA
+  document.querySelectorAll('[data-select-service]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const select = document.getElementById('contact-service');
+      if (select && trigger.dataset.selectService) {
+        select.value = trigger.dataset.selectService;
+      }
+    });
+  });
+
+  // 4. Accessible Contact Form Validation
+  const form = document.getElementById('contact-form');
+  const statusBox = document.getElementById('form-status');
+  const whatsappBtn = document.getElementById('send-whatsapp-btn');
+
+  if (form) {
+    const fields = Array.from(form.querySelectorAll('input[name], select[name], textarea[name]')).filter(
+      (el) => el.type !== 'hidden' && el.getAttribute('aria-hidden') !== 'true'
+    );
+
+    const getErr = (field) => {
+      const val = field.value.trim();
+      if (field.required && !val) return `Please enter your ${field.dataset.label || field.name}.`;
+      if (field.validity.typeMismatch && field.type === 'email') return 'Please enter a valid email address.';
+      if (field.validity.tooShort) return `Please write at least ${field.minLength} characters.`;
+      return '';
+    };
+
+    const setErr = (field, msg) => {
+      const errEl = document.getElementById(`${field.id}-error`);
+      if (msg) {
+        field.setAttribute('aria-invalid', 'true');
+        if (errEl) errEl.textContent = msg;
+      } else {
+        field.removeAttribute('aria-invalid');
+        if (errEl) errEl.textContent = '';
+      }
+    };
+
+    const validateField = (f) => {
+      const msg = getErr(f);
+      setErr(f, msg);
+      return !msg;
+    };
+
+    fields.forEach((f) => {
+      let touched = false;
+      f.addEventListener('input', () => {
+        if (f.getAttribute('aria-invalid') === 'true') validateField(f);
+        if (f.value.trim().length > 0) touched = true;
+      });
+      f.addEventListener('blur', () => {
+        if (touched || f.value.trim().length > 0) validateField(f);
+      });
+    });
+
+    const showStatus = (type, msg) => {
+      if (!statusBox) return;
+      statusBox.hidden = false;
+      statusBox.className = `form-status form-status--${type}`;
+      statusBox.textContent = msg;
+    };
+
+    const runValidation = () => {
+      let firstInvalid = null;
+      for (const f of fields) {
+        if (!validateField(f) && !firstInvalid) firstInvalid = f;
+      }
+      if (firstInvalid) {
+        showStatus('error', 'Please review the highlighted fields before sending.');
+        firstInvalid.focus();
+        return false;
+      }
+      return true;
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const trap = form.querySelector('input[name="website_url"]');
+      if (trap && trap.value.trim() !== '') return;
+      if (!runValidation()) return;
+
+      const data = new FormData(form);
+      const name = (data.get('name') || '').toString().trim();
+      const email = (data.get('email') || '').toString().trim();
+      const service = (data.get('service') || '').toString().trim();
+      const message = (data.get('message') || '').toString().trim();
+
+      const endpoint = (form.dataset.endpoint || '').trim();
+      if (endpoint) {
+        try {
+          const res = await fetch(endpoint, { method: 'POST', headers: { Accept: 'application/json' }, body: data });
+          if (!res.ok) throw new Error();
+          form.reset();
+          showStatus('success', 'Thank you! Your inquiry has been sent.');
+        } catch {
+          showStatus('error', 'Submission failed. Please use WhatsApp or Email directly.');
+        }
+        return;
+      }
+
+      const subject = encodeURIComponent(`Portfolio Inquiry (${service}) — ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nTopic: ${service}\n\nDetails:\n${message}`);
+      window.location.href = `mailto:abdullkais.a@gmail.com?subject=${subject}&body=${body}`;
+      showStatus('success', 'Your email app has been opened with your inquiry details.');
+    });
+
+    if (whatsappBtn) {
+      whatsappBtn.addEventListener('click', () => {
+        if (!runValidation()) return;
+        const data = new FormData(form);
+        const name = (data.get('name') || '').toString().trim();
+        const email = (data.get('email') || '').toString().trim();
+        const service = (data.get('service') || '').toString().trim();
+        const message = (data.get('message') || '').toString().trim();
+        const text = encodeURIComponent(`Hi Abdul Kais, I'm ${name} (${email}).\nTopic: ${service}\n\n${message}`);
+        window.open(`https://wa.me/919567519543?text=${text}`, '_blank', 'noopener,noreferrer');
+        showStatus('success', 'WhatsApp chat opened with your pre-filled inquiry.');
+      });
+    }
+  }
+
+  // 5. Progressive Scroll Reveal with Staggered Timing
   const prefersNoMotion = window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
 
-  if (!supportsViewTimeline && prefersNoMotion && 'IntersectionObserver' in window) {
-    const items = document.querySelectorAll('.reveal');
-    if (items.length > 0) {
-      const observer = new IntersectionObserver(
+  if (prefersNoMotion && 'IntersectionObserver' in window) {
+    const items = Array.from(document.querySelectorAll('.reveal'));
+    if (items.length) {
+      const obs = new IntersectionObserver(
         (entries) => {
           for (const entry of entries) {
             if (entry.isIntersecting) {
               entry.target.classList.remove('reveal--io-pending');
               entry.target.classList.add('reveal--io-visible');
-              observer.unobserve(entry.target);
+              obs.unobserve(entry.target);
             }
           }
         },
-        { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+        { threshold: 0.06, rootMargin: '0px 0px -24px 0px' }
       );
-
-      items.forEach((el) => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top > window.innerHeight * 0.95) {
+      items.forEach((el, idx) => {
+        el.style.setProperty('--reveal-delay', `${(idx % 3) * 65}ms`);
+        if (el.getBoundingClientRect().top > window.innerHeight * 0.94) {
           el.classList.add('reveal--io-pending');
-          observer.observe(el);
+          obs.observe(el);
+        } else {
+          el.classList.add('reveal--io-visible');
         }
       });
     }

@@ -3,27 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light dark">
-  <script>
-    try {
-      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
-    } catch {}
-  </script>
-  <title>Abdul Kais | Web Designer &amp; Digital Marketing Specialist in Kasaragod, Kerala</title>
-  <meta name="description" content="Portfolio of Abdul Kais (ABDULKAIS), a Web Designer and Digital Marketing Specialist in Kasaragod, Kerala. Designing responsive WordPress, Shopify, and SEO-ready websites.">
+  <meta name="color-scheme" content="light">
+  <title>Abdul Kais | Web Designer, WordPress &amp; Shopify Developer, Digital Marketer &amp; AI Video Creator</title>
+  <meta name="description" content="Single-page portfolio of Abdul Kais (ABDULKAIS) — Web Designer, WordPress &amp; Shopify Developer, Video Editor, SEO Strategist, and AI Video Creator in Kasaragod, Kerala. Explore 10+ live UAE &amp; India websites, commercial edits, AI reels, and Canva posters.">
   <meta name="author" content="Abdul Kais">
   <link rel="canonical" href="https://abdulkais.com/">
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ABDULKAIS">
-  <meta property="og:title" content="Abdul Kais | Web Designer &amp; Digital Marketing Specialist">
-  <meta property="og:description" content="Responsive WordPress &amp; Shopify websites, practical on-page SEO, and digital marketing solutions from Kasaragod, Kerala.">
+  <meta property="og:title" content="Abdul Kais | Web Designer, Digital Marketer, Video Editor &amp; AI Video Creator">
+  <meta property="og:description" content="Over 1 year of hands-on experience across 15+ WordPress &amp; Shopify websites, on-page SEO, video editing, posters, and scene-based AI video reels.">
   <meta property="og:url" content="https://abdulkais.com/">
   <meta property="og:image" content="https://abdulkais.com/assets/images/abdul-kais-portrait.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Abdul Kais | Web Designer &amp; Digital Marketing Specialist">
-  <meta name="twitter:description" content="Web Designer &amp; Digital Marketing Specialist based in Kasaragod, Kerala.">
 
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,15 +33,14 @@
         "@type": "WebSite",
         "@id": "https://abdulkais.com/#website",
         "url": "https://abdulkais.com/",
-        "name": "ABDULKAIS — Abdul Kais Portfolio",
-        "description": "Personal portfolio of Abdul Kais, Web Designer and Digital Marketing Specialist based in Kasaragod, Kerala, India."
+        "name": "ABDULKAIS — Abdul Kais Portfolio"
       },
       {
         "@type": "Person",
         "@id": "https://abdulkais.com/#person",
         "name": "Abdul Kais",
-        "alternateName": "Abdulkais",
-        "jobTitle": "Web Designer & Digital Marketing Specialist",
+        "alternateName": ["Abdulkais"],
+        "jobTitle": "Web Designer, Digital Marketing Specialist, Video Editor & AI Video Creator",
         "url": "https://abdulkais.com/",
         "image": "https://abdulkais.com/assets/images/abdul-kais-portrait.jpg",
         "email": "mailto:abdullkais.a@gmail.com",
@@ -59,6 +51,10 @@
           "addressRegion": "Kerala",
           "addressCountry": "IN"
         },
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Sree Narayana Guru Open University (SGOU)"
+        },
         "sameAs": [
           "https://www.linkedin.com/in/abdul-kais-a43859371/"
         ],
@@ -66,12 +62,17 @@
           "WordPress",
           "Elementor",
           "WPBakery",
+          "Salient",
           "Shopify",
           "WooCommerce",
           "On-Page SEO",
           "Digital Marketing",
           "Meta Ads",
-          "Responsive Web Design"
+          "Video Editing",
+          "AI Video Production",
+          "Adobe Premiere Pro",
+          "CapCut Desktop",
+          "Canva"
         ]
       }
     ]
@@ -84,36 +85,25 @@
   <header class="site-header">
     <div class="container">
       <div class="nav-pill">
-        <a href="index.html" class="brand" aria-label="ABDULKAIS Home">
+        <a href="#home" class="brand" aria-label="ABDULKAIS Home">
           <span class="brand__mark" aria-hidden="true">AK</span>
           <span>ABDULKAIS</span>
         </a>
 
         <nav aria-label="Primary">
           <ul class="nav-links">
-            <li><a href="index.html" aria-current="page">Home</a></li>
-            <li><a href="about/index.html">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="projects/index.html">Projects</a></li>
-            <li><a href="services/index.html">Services</a></li>
-            <li><a href="contact/index.html">Contact</a></li>
+            <li><a href="#work" class="is-active">Work</a></li>
+            <li><a href="#video-editing">Video Editing</a></li>
+            <li><a href="#videos">AI Videos</a></li>
+            <li><a href="#posters">Posters</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
 
         <div class="nav-actions">
-          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch color theme">
-            <span class="visually-hidden" data-theme-label>Switch color theme</span>
-            <svg class="theme-toggle__sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="4"/>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-            </svg>
-            <svg class="theme-toggle__moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
-            </svg>
-          </button>
-
-          <a href="contact/index.html" class="btn btn--primary btn--sm nav-cta-desktop">Let's Talk</a>
-
+          <a href="#contact" class="btn btn--primary btn--sm nav-cta-desktop">Let's Talk</a>
           <button type="button" class="nav-menu-btn" data-open-menu aria-label="Open navigation menu" aria-controls="mobile-nav-dialog">
             <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
               <line x1="4" y1="7" x2="20" y2="7"/>
@@ -132,7 +122,7 @@
         <span class="brand__mark" aria-hidden="true">AK</span>
         <span>ABDULKAIS</span>
       </span>
-      <button type="button" class="theme-toggle" data-close-menu aria-label="Close navigation menu">
+      <button type="button" class="icon-btn" data-close-menu aria-label="Close navigation menu">
         <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <path d="M18 6 6 18M6 6l12 12"/>
         </svg>
@@ -140,124 +130,78 @@
     </div>
     <nav aria-label="Mobile">
       <ul class="mobile-dialog__list">
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="about/index.html">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="projects/index.html">Projects</a></li>
-        <li><a href="services/index.html">Services</a></li>
-        <li><a href="contact/index.html">Contact</a></li>
+        <li><a href="#work">Selected Work (19)</a></li>
+        <li><a href="#video-editing">Video Editing (4)</a></li>
+        <li><a href="#videos">AI Video Reels (6)</a></li>
+        <li><a href="#posters">Posters (6)</a></li>
+        <li><a href="#about">About &amp; Education</a></li>
+        <li><a href="#skills">Skills &amp; Tools</a></li>
+        <li><a href="#services">Services &amp; FAQ</a></li>
+        <li><a href="#contact">Contact &amp; Free QC</a></li>
       </ul>
     </nav>
-    <a href="contact/index.html" class="btn btn--primary" style="inline-size: 100%;">Let's Talk</a>
+    <a href="#contact" class="btn btn--primary" style="inline-size: 100%;">Let's Talk</a>
   </dialog>
 
   <main id="main-content" tabindex="-1">
-    <!-- HERO SECTION -->
-    <section class="hero">
+    <!-- HERO -->
+    <section class="hero" id="home">
       <div class="container">
         <div class="hero__grid">
-          <div class="hero__content">
-            <div class="hero__top">
-              <p class="eyebrow eyebrow--pill">
-                <span class="eyebrow__dot" aria-hidden="true"></span>
-                Kasaragod, Kerala &middot; Web Design &amp; Digital Marketing
-              </p>
+          <div class="hero__copy">
+            <p class="eyebrow eyebrow--pill" style="justify-self: start;">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              Kasaragod, Kerala &middot; Web Design &middot; Digital Marketing &middot; AI Video
+            </p>
 
-              <h1>I Design Websites. I Build <span class="serif-italic">Digital</span> Experiences.</h1>
+            <h1>I Design Websites. I Build <span class="serif-italic">Digital</span> Experiences.</h1>
 
-              <p class="lead">
-                I'm Abdul Kais, a Web Designer &amp; Digital Marketing Specialist from Kasaragod, Kerala.
-                I create modern websites and practical digital solutions that help businesses build their online presence.
-              </p>
+            <p class="lead">
+              I'm Abdul Kais, a Web Designer, Digital Marketing Specialist, and Video &amp; AI Content Creator with
+              1+ year of hands-on agency and freelance experience. I build responsive WordPress &amp; Shopify websites,
+              check homepages for UX mistakes, and produce commercial and AI-driven video reels.
+            </p>
 
-              <div class="btn-group">
-                <a href="projects/index.html" class="btn btn--primary">
-                  View My Work
-                  <span aria-hidden="true">&rarr;</span>
-                </a>
-                <a href="contact/index.html" class="btn btn--outline">Let's Talk</a>
-              </div>
+            <div class="btn-group">
+              <a href="#work" class="btn btn--primary">Explore Selected Work &darr;</a>
+              <a href="https://wa.me/919567519543?text=Hi%20Abdul%20Kais%2C%20I%20would%20like%20a%20free%20homepage%20QC%20for%20my%20website." target="_blank" rel="noopener noreferrer" class="btn btn--outline">Free Homepage QC on WhatsApp &rarr;</a>
             </div>
 
-            <div class="hero__meta-strip">
-              <div class="hero__meta-item">
-                <span>Role:</span>
-                <strong>Web Designer at PA Graphics</strong>
+            <div class="hero__stats">
+              <div>
+                <span class="stat-item__value">15+</span>
+                <span class="stat-item__label">WordPress &amp; Shopify builds</span>
               </div>
-              <div class="hero__meta-item">
-                <span>Core Stack:</span>
-                <strong>WordPress &middot; Shopify &middot; On-Page SEO</strong>
+              <div>
+                <span class="stat-item__value">10+</span>
+                <span class="stat-item__label">Live UAE &amp; India sites</span>
               </div>
-              <div class="hero__meta-item">
-                <span>Certification:</span>
-                <strong>IOD Digital Marketing (Sep 2025)</strong>
+              <div>
+                <span class="stat-item__value">10 Reels</span>
+                <span class="stat-item__label">4 Commercial + 6 AI videos</span>
+              </div>
+              <div>
+                <span class="stat-item__value">6 Posters</span>
+                <span class="stat-item__label">Canva &amp; promotional graphics</span>
               </div>
             </div>
           </div>
 
-          <!-- Fieldline-Inspired 2-Column Bento Visual Composition -->
-          <div class="hero__bento">
-            <div class="hero__stack">
-              <div class="bento-frame">
-                <div class="bento-inner-card">
-                  <div class="bento-card__head">
-                    <span>Core Practice</span>
-                    <span class="status-live">Active</span>
-                  </div>
-                  <div class="signal-row">
-                    <div>
-                      <span class="signal-row__title">WordPress &amp; Builders</span>
-                      <span class="signal-row__sub">Elementor &middot; WPBakery &middot; Salient</span>
-                    </div>
-                    <span class="tag-badge tag-badge--accent">Practical</span>
-                  </div>
-                  <div class="signal-row">
-                    <div>
-                      <span class="signal-row__title">Shopify Stores</span>
-                      <span class="signal-row__sub">Theme edits &amp; product setup</span>
-                    </div>
-                    <span class="tag-badge">E-Commerce</span>
-                  </div>
-                  <div class="signal-row">
-                    <div>
-                      <span class="signal-row__title">On-Page SEO</span>
-                      <span class="signal-row__sub">Headings, Rank Math &amp; metadata</span>
-                    </div>
-                    <span class="tag-badge">Search</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="bento-frame bento-frame--sage">
-                <div class="bento-inner-card">
-                  <div class="bento-card__head">
-                    <span>Studio Output</span>
-                    <span class="tag-badge tag-badge--accent">Feb 2025 &ndash; Now</span>
-                  </div>
-                  <p style="margin: 0; font-size: 1.55rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15;">
-                    15&ndash;20 WordPress &amp; 2 Shopify Sites
-                  </p>
-                  <p class="muted" style="margin: 0; font-size: 0.82rem;">
-                    Contributed across business, corporate, educational, restaurant, and e-commerce projects.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="portrait-card">
+          <div class="hero__portrait-wrap">
+            <div class="portrait-stage">
               <img
                 src="assets/images/abdul-kais-portrait.jpg"
-                alt="Portrait of Abdul Kais, Web Designer and Digital Marketing Specialist"
+                alt="Portrait of Abdul Kais, Web Designer, Digital Marketing Specialist, and Video Editor"
                 width="819"
                 height="1024"
                 fetchpriority="high"
               >
-              <div class="portrait-card__caption">
+              <div class="portrait-float-card">
                 <div>
-                  <span class="portrait-card__name">Abdul Kais</span>
-                  <span class="portrait-card__role">Kumbala, Kasaragod, India</span>
+                  <strong>Abdul Kais</strong>
+                  <span>Web Designer &middot; Video &amp; AI Creator</span>
                 </div>
-                <span class="tag-badge tag-badge--accent">Available</span>
+                <span class="tag-badge tag-badge--accent">1+ Yr Exp</span>
               </div>
             </div>
           </div>
@@ -265,715 +209,1642 @@
       </div>
     </section>
 
-    <!-- INTRODUCTION SECTION -->
-    <section class="section section--surface" id="about-intro">
+    <!-- FREE HOMEPAGE QC OFFER BANNER (SEPARATE FROM WEBSITE DESIGN) -->
+    <section id="qc-offer" style="padding-block-end: 3rem;">
       <div class="container">
-        <div class="split-intro">
-          <div>
-            <p class="eyebrow">01 &middot; Introduction</p>
-            <h2>Thoughtful web design paired with practical digital visibility.</h2>
+        <div class="qc-banner">
+          <div style="display: grid; gap: 0.45rem;">
+            <span class="eyebrow" style="margin: 0; color: var(--color-accent);">Free Website Homepage Quality Check (QC)</span>
+            <p style="margin: 0; font-weight: 600; color: var(--color-ink);">
+              Are you sure your homepage is fully ready or looking good? I can spot the mistakes and let you know. If you want a free QC, message me on WhatsApp.
+            </p>
           </div>
-
-          <div style="display: grid; gap: 1.25rem;">
-            <p class="lead">
-              I am a web designer and digital marketing specialist passionate about creating modern websites,
-              improving digital experiences, and helping businesses establish a strong online presence.
-            </p>
-            <p class="muted" style="margin: 0;">
-              I work primarily with WordPress and Shopify, combining visual design, structured content layouts,
-              and foundational SEO knowledge to create websites that are clear for visitors and easy to navigate
-              across desktop, tablet, and mobile devices. Alongside web design, I am developing skills in lead
-              generation, social media content, and AI-assisted creative workflows.
-            </p>
-            <div class="btn-group">
-              <a href="about/index.html" class="btn btn--dark btn--sm">More About Me &rarr;</a>
-              <a href="https://www.linkedin.com/in/abdul-kais-a43859371/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">
-                LinkedIn Profile
-              </a>
-            </div>
+          <div class="btn-group">
+            <a href="https://wa.me/919567519543?text=Hi%20Abdul%20Kais%2C%20I%20want%20a%20free%20homepage%20QC%20for%20my%20website." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">WhatsApp Free QC &rarr;</a>
+            <a href="#contact" class="btn btn--outline btn--sm" data-select-service="Free Homepage QC Review">Submit Website URL &rarr;</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SELECTED PROJECTS -->
-    <section class="section" id="projects">
+    <!-- 01. SELECTED WORK, LIVE WEBSITES & MARKETING STRATEGIES -->
+    <section class="section section--surface" id="work">
       <div class="container">
         <div class="section-header">
           <div class="section-header__copy">
-            <p class="eyebrow">02 &middot; Selected Projects</p>
-            <h2>Real client websites, layout work, and campaign concepts.</h2>
+            <p class="eyebrow">01 &middot; Selected Portfolio &amp; Client Work</p>
+            <h2>Live client websites &amp;<br>marketing strategy work.</h2>
             <p class="lead">
-              Every project below reflects my actual scope of contribution&mdash;from WordPress page building and
-              bilingual RTL layouts to brand presentation, on-page SEO, and student lead-generation funnels.
+              A transparent look at live client websites I have worked on across UAE &amp; India, alongside honest
+              SEO case-study writing, digital audits, strategy proposals, and custom CRM work.
             </p>
           </div>
-          <a href="projects/index.html" class="btn btn--outline">View All Projects &rarr;</a>
         </div>
 
-        <div class="projects-grid">
-          <!-- Featured Project: PA Graphics -->
-          <article class="project-card project-card--featured reveal">
-            <div class="project-card__media">
+        <search>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn" data-filter-btn="all" aria-pressed="true">All Work (19)</button>
+            <button type="button" class="filter-btn" data-filter-btn="websites" aria-pressed="false">Client Websites (15)</button>
+            <button type="button" class="filter-btn" data-filter-btn="ecommerce" aria-pressed="false">E-Commerce &amp; Shopify (2)</button>
+            <button type="button" class="filter-btn" data-filter-btn="marketing" aria-pressed="false">Marketing &amp; SEO Strategies (3)</button>
+            <button type="button" class="filter-btn" data-filter-btn="explorations" aria-pressed="false">CRM &amp; Custom Builds (1)</button>
+          </div>
+          <p id="work-filter-status" class="muted" role="status" aria-live="polite" style="margin: 0 0 1.75rem;">
+            Showing 6 of 19 projects (click Load More below to view all).
+          </p>
+        </search>
+
+        <div class="work-grid">
+          <!-- 1. Amartec -->
+          <article class="work-card reveal"
+            data-work-cats="websites"
+            data-case-title="Amartec Project Management Co LLC"
+            data-case-sector="Client Website &middot; Construction &amp; Engineering (GCC &amp; India)"
+            data-case-summary="Corporate website presentation for Civil, MEP, and ELV engineering project management services across the GCC and India."
+            data-case-contrib="Built and refined WordPress homepage and service sections|Structured engineering project consultation CTAs|Checked responsive layout across desktop, tablet, and mobile"
+            data-case-tools="WordPress,Elementor / WPBakery,Responsive Design,On-Page SEO"
+            data-case-url="https://amartec.ae/">
+            <div class="work-card__media">
               <div class="browser-frame">
                 <div class="browser-frame__bar">
                   <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                  <div class="browser-frame__url">https://pagraphics.in/</div>
+                  <div class="browser-frame__url">https://amartec.ae/</div>
                 </div>
                 <div class="browser-frame__viewport">
-                  <img
-                    src="assets/images/project-pagraphics.jpg"
-                    alt="PA Graphics website interface featuring agency headline, service tags, and mockup showcase"
-                    width="1200"
-                    height="750"
-                  >
+                  <img src="assets/images/projects/amartec.jpg" alt="Amartec Project Management Co LLC website homepage screenshot" width="960" height="600" loading="lazy">
                 </div>
               </div>
             </div>
-
-            <div class="project-card__body">
+            <div class="work-card__body">
               <div>
-                <div class="project-card__meta">
-                  <span class="tag-badge tag-badge--accent">WordPress</span>
-                  <span class="tag-badge">Website Design</span>
-                  <span class="tag-badge">Agency</span>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">UAE &middot; Client Website</span>
+                  <span class="tag-badge">WordPress</span>
                 </div>
-                <h3 class="project-card__title">PA Graphics</h3>
-                <p class="project-card__desc">
-                  Agency website design and WordPress development contributions, translating client-ready content
-                  into structured sections with visual layout refinements and responsive polish.
-                </p>
+                <h3 class="h3">Amartec Project Management</h3>
+                <p class="work-card__desc">Civil, MEP, and ELV engineering consultancy platform structured with service clarity and consultation pathways.</p>
               </div>
-              <div class="project-card__footer">
-                <a href="projects/pa-graphics/index.html" class="text-link">Read Case Study &rarr;</a>
-                <a href="https://pagraphics.in/" target="_blank" rel="noopener noreferrer" class="muted" style="font-size: 0.85rem;">Live Site &#8599;</a>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://amartec.ae/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
               </div>
             </div>
           </article>
 
-          <!-- Project: Al-Furqan Educational Trust -->
-          <article class="project-card reveal">
-            <div class="project-card__media">
+          <!-- 2. Beyond Bridge Properties -->
+          <article class="work-card reveal"
+            data-work-cats="websites"
+            data-case-title="Beyond Bridge Properties"
+            data-case-sector="Client Website &middot; Real Estate Brokerage (UAE)"
+            data-case-summary="Real estate website showcasing luxury Dubai properties and investor-ready advisory modules."
+            data-case-contrib="Styled property showcase blocks and responsive cards|Improved homepage hierarchy and lead capture spacing|Reviewed mobile viewport alignment"
+            data-case-tools="WordPress,UI Layout,Responsive Polish,On-Page SEO"
+            data-case-url="https://beyondbridgeproperties.com/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://beyondbridgeproperties.com/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/projects/beyondbridge.jpg" alt="Beyond Bridge Properties Dubai real estate website screenshot" width="960" height="600" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Dubai &middot; Client Website</span>
+                  <span class="tag-badge">Real Estate</span>
+                </div>
+                <h3 class="h3">Beyond Bridge Properties</h3>
+                <p class="work-card__desc">Real estate web experience designed with clean property hierarchy, inquiry forms, and responsive grids.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://beyondbridgeproperties.com/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Farmking -->
+          <article class="work-card reveal"
+            data-work-cats="websites"
+            data-case-title="Farmking UAE"
+            data-case-sector="Client Website &middot; Agricultural Equipment &amp; Pumps (UAE)"
+            data-case-summary="Product catalog website for Farmking agricultural sprayers, water pumps, and farm machinery in the UAE."
+            data-case-contrib="Structured equipment categories and product detail sections|Applied technical metadata and heading tags|Refined typography and image spacing"
+            data-case-tools="WordPress,WooCommerce / Catalog,On-Page SEO,Responsive UI"
+            data-case-url="https://farmking.ae/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://farmking.ae/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/projects/farmking.jpg" alt="Farmking UAE agricultural machinery catalog website screenshot" width="960" height="600" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">UAE &middot; Client Website</span>
+                  <span class="tag-badge">Machinery Catalog</span>
+                </div>
+                <h3 class="h3">Farmking UAE</h3>
+                <p class="work-card__desc">Agricultural equipment catalog showcasing sprayers, water pumps, and category navigation across UAE markets.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://farmking.ae/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Layora Perfumes -->
+          <article class="work-card reveal"
+            data-work-cats="websites,ecommerce"
+            data-case-title="Layora Perfumes"
+            data-case-sector="Client Website &middot; Fragrance Shopify E-Commerce Store"
+            data-case-summary="Shopify e-commerce storefront designed for fragrance collections, product discovery, and mobile shopping."
+            data-case-contrib="Customized Shopify theme sections and fragrance catalog structure|Improved product descriptions, titles, and mobile checkout flow|Applied clean product SEO metadata"
+            data-case-tools="Shopify,Theme Customisation,Shopify SEO,Product Optimization"
+            data-case-url="https://layoraperfumes.com/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://layoraperfumes.com/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <div class="ui-preview" style="background: linear-gradient(155deg, #1E1C1A 0%, #3A3228 100%); color: #F5F2EA;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; font-weight: 700; letter-spacing: 0.08em;">
+                      <span>LAYORA PERFUMES</span>
+                      <span>SHOPIFY STORE</span>
+                    </div>
+                    <div>
+                      <div style="font-family: var(--font-serif); font-style: italic; font-size: 1.55rem; color: #FFFFFF; line-height: 1.15;">Signature Fragrances &amp; Gift Sets</div>
+                      <div style="margin-top: 0.5rem; font-size: 0.72rem; color: #D7D1C5;">Custom Shopify theme layout &middot; Product SEO &amp; mobile cart</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Shopify Store</span>
+                  <span class="tag-badge">E-Commerce</span>
+                </div>
+                <h3 class="h3">Layora Perfumes</h3>
+                <p class="work-card__desc">Shopify fragrance storefront built with custom collection layouts, product SEO optimization, and mobile UX.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://layoraperfumes.com/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Store &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Vonvault -->
+          <article class="work-card reveal"
+            data-work-cats="websites,ecommerce"
+            data-case-title="Vonvault"
+            data-case-sector="Client Website &middot; Apparel &amp; Streetwear Shopify Store (India)"
+            data-case-summary="Shopify streetwear storefront at vonvault.in presenting Bestsellers, Denims, Tops, Flash Sales, and order tracking with clean merchandising."
+            data-case-contrib="Configured Shopify storefront sections, collections, and hero merchandising|Structured Bestsellers, Denims, and Tops navigation paths|Checked mobile shopping UX, typography contrast, and product discovery"
+            data-case-tools="Shopify,Store Customisation,Product Optimization,E-Commerce SEO"
+            data-case-url="https://vonvault.in/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://vonvault.in/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/projects/vonvault.jpg" alt="Vonvault Shopify streetwear website hero screenshot" width="960" height="600" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">India &middot; Shopify Store</span>
+                  <span class="tag-badge">E-Commerce</span>
+                </div>
+                <h3 class="h3">Vonvault</h3>
+                <p class="work-card__desc">Shopify streetwear storefront structured around Bestsellers, Denims, Tops, and clean mobile checkout.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://vonvault.in/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Store &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Bainuname -->
+          <article class="work-card reveal"
+            data-work-cats="websites"
+            data-case-title="Bainuna Middle East"
+            data-case-sector="Client Website &middot; Industrial Trade &amp; Supply (UAE)"
+            data-case-summary="Multi-division corporate platform for Bainuna Middle East presenting industrial divisions, procurement specs, and brand presence."
+            data-case-contrib="Assembled multi-section WordPress pages with Elementor|Standardized typography spacing and visual containers|Verified desktop and mobile responsiveness"
+            data-case-tools="WordPress,Elementor,Corporate UI,Cross-Device QA"
+            data-case-url="https://bainuname.ae/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://bainuname.ae/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/projects/bainuname.jpg" alt="Bainuna Middle East UAE corporate website screenshot" width="960" height="600" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">UAE &middot; Client Website</span>
+                  <span class="tag-badge">Corporate</span>
+                </div>
+                <h3 class="h3">Bainuna Middle East</h3>
+                <p class="work-card__desc">Multi-division corporate web presence featuring clean industrial branding and structured procurement layouts.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://bainuname.ae/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Auger Dynamic UAE -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="websites"
+            data-case-title="Auger Dynamic UAE"
+            data-case-sector="Client Website &middot; Technical Solutions &amp; Engineering (UAE)"
+            data-case-summary="Corporate website for Auger Dynamic UAE highlighting technical capabilities and project services."
+            data-case-contrib="Implemented structured service sections and inquiry links|Balanced text density with visual contrast|Performed layout &amp; browser compatibility QA"
+            data-case-tools="WordPress,WPBakery / Elementor,Responsive QA,On-Page SEO"
+            data-case-url="https://augerdynamicuae.com/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://augerdynamicuae.com/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/projects/augerdynamic.jpg" alt="Auger Dynamic UAE technical services website screenshot" width="960" height="600" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">UAE &middot; Client Website</span>
+                  <span class="tag-badge">Technical Services</span>
+                </div>
+                <h3 class="h3">Auger Dynamic UAE</h3>
+                <p class="work-card__desc">Industrial service website built for clear specification presentation and fast mobile B2B inquiries.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://augerdynamicuae.com/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. LP Renew -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="websites"
+            data-case-title="LP Renew — Life Path Renew"
+            data-case-sector="Client Website &middot; Personal Coaching &amp; Renewal Programs"
+            data-case-summary="Warm editorial coaching website for Life Path Renew presenting transformation programs, philosophy, and session bookings."
+            data-case-contrib="Crafted human-centered section flow and readable typography|Set up clean contact and consultation calls-to-action|Ensured calm mobile pacing and hierarchy"
+            data-case-tools="WordPress,Editorial Layout,Typography,UX Flow"
+            data-case-url="https://lprenew.com/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://lprenew.com/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/projects/lprenew.jpg" alt="LP Renew Life Path Renew coaching website screenshot" width="960" height="600" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Client Website</span>
+                  <span class="tag-badge">Coaching &amp; Editorial</span>
+                </div>
+                <h3 class="h3">LP Renew (Life Path Renew)</h3>
+                <p class="work-card__desc">Coaching website designed with breathable whitespace, readable copy blocks, and guided consultation flow.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://lprenew.com/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Falcon BMT -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="websites"
+            data-case-title="Falcon Building Materials Trading"
+            data-case-sector="Client Website &middot; Construction Supply &amp; Hardware (UAE)"
+            data-case-summary="B2B catalog website for Falcon Building Materials Trading featuring construction materials, timber, steel, and trade inquiries."
+            data-case-contrib="Organized product divisions into clear browseable grids|Optimized heading hierarchy and image alt attributes|Tested cross-browser mobile rendering"
+            data-case-tools="WordPress,Catalog Structure,On-Page SEO,Responsive Design"
+            data-case-url="https://falconbmt.com/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://falconbmt.com/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/projects/falconbmt.jpg" alt="Falcon Building Materials Trading UAE website screenshot" width="960" height="600" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">UAE &middot; Client Website</span>
+                  <span class="tag-badge">Building Materials</span>
+                </div>
+                <h3 class="h3">Falcon Building Materials</h3>
+                <p class="work-card__desc">Structured B2B building supply website enabling contractors to browse product categories and request quotes.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://falconbmt.com/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Abalone DXB -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="websites"
+            data-case-title="Abalone Interior Decoration LLC"
+            data-case-sector="Client Website &middot; Luxury Interior Fit-Out (Dubai, UAE)"
+            data-case-summary="Visual portfolio website for Abalone Dubai showcasing residential and commercial interior fit-out projects."
+            data-case-contrib="Styled portfolio gallery and project showcase sections|Refined dark/light visual contrast and spacing|Checked mobile gallery responsiveness"
+            data-case-tools="WordPress,Visual Galleries,Responsive UI,Brand Presentation"
+            data-case-url="https://abalonedxb.com/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://abalonedxb.com/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/projects/abalonedxb.jpg" alt="Abalone Interior Decoration Dubai website screenshot" width="960" height="600" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Dubai &middot; Client Website</span>
+                  <span class="tag-badge">Interior Design</span>
+                </div>
+                <h3 class="h3">Abalone Interiors Dubai</h3>
+                <p class="work-card__desc">Architectural interior fit-out showcase featuring curated visual project galleries and sleek navigation.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://abalonedxb.com/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Within and Beyond -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="websites"
+            data-case-title="Within and Beyond"
+            data-case-sector="Client Website &middot; Wellness &amp; Holistic Advisory (UAE)"
+            data-case-summary="Calm, clean editorial platform built to communicate services, client journeys, and session booking clearly."
+            data-case-contrib="Structured minimalist landing sections|Improved text legibility and breathing space|Tested mobile menu and contact forms"
+            data-case-tools="WordPress,Elementor,Minimal UI,UX Improvements"
+            data-case-url="https://withinandbeyond.ae/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://withinandbeyond.ae/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/projects/withinandbeyond.jpg" alt="Within and Beyond UAE website homepage screenshot" width="960" height="600" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">UAE &middot; Client Website</span>
+                  <span class="tag-badge">Editorial UI</span>
+                </div>
+                <h3 class="h3">Within and Beyond</h3>
+                <p class="work-card__desc">Calm, structured editorial website focused on clarity, whitespace, and intuitive session discovery.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://withinandbeyond.ae/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12. Al Furqan School -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="websites"
+            data-case-title="Al Furqan Senior Secondary School"
+            data-case-sector="Client Website &middot; Education Institution (Kerala, India)"
+            data-case-summary="Educational website designed to give parents and students easy access to admissions, academics, and campus announcements."
+            data-case-contrib="Worked on page section structure and admissions layout|Organized academic info into scannable cards|Verified mobile responsiveness for parents"
+            data-case-tools="WordPress,Page Structure,Education UX,Responsive Design"
+            data-case-url="https://alfurqan.edu.in/">
+            <div class="work-card__media">
               <div class="browser-frame">
                 <div class="browser-frame__bar">
                   <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
                   <div class="browser-frame__url">https://alfurqan.edu.in/</div>
                 </div>
                 <div class="browser-frame__viewport">
-                  <img
-                    src="assets/images/project-alfurqan.jpg"
-                    alt="Al-Furqan Educational Trust website displaying campus aerial view and institutional navigation"
-                    width="1200"
-                    height="750"
-                  >
+                  <img src="assets/images/project-alfurqan.jpg" alt="Al Furqan Senior Secondary School website preview" width="1200" height="750" loading="lazy">
                 </div>
               </div>
             </div>
-            <div class="project-card__body">
+            <div class="work-card__body">
               <div>
-                <div class="project-card__meta">
-                  <span class="tag-badge tag-badge--accent">WordPress</span>
-                  <span class="tag-badge">On-Page SEO</span>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Kerala &middot; Client Website</span>
                   <span class="tag-badge">Education</span>
                 </div>
-                <h3 class="project-card__title">Al-Furqan Educational Trust</h3>
-                <p class="project-card__desc">
-                  Structured educational content presentation and SEO-focused updates covering the CBSE School,
-                  PU College (Science &amp; Commerce), and three-year Arabic College programme.
-                </p>
+                <h3 class="h3">Al Furqan School</h3>
+                <p class="work-card__desc">School website tailored for parents and prospective students with clear admissions pathways and updates.</p>
               </div>
-              <div class="project-card__footer">
-                <a href="projects/al-furqan-educational-trust/index.html" class="text-link">Read Case Study &rarr;</a>
-                <a href="https://alfurqan.edu.in/" target="_blank" rel="noopener noreferrer" class="muted" style="font-size: 0.85rem;">Live Site &#8599;</a>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://alfurqan.edu.in/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
               </div>
             </div>
           </article>
 
-          <!-- Project: Zaatar Restaurant -->
-          <article class="project-card reveal">
-            <div class="project-card__media">
+          <!-- 13. MY12 Creations -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="websites"
+            data-case-title="MY12 Creations"
+            data-case-sector="Client Website &middot; Bilingual Brand Agency (Arabic &amp; English)"
+            data-case-summary="WordPress website featuring bilingual English/Arabic presentation, RTL alignment considerations, and clear page hierarchy."
+            data-case-contrib="Refined bilingual WordPress sections and spacing|Addressed Arabic/English RTL flow and alignment details|Improved overall navigation structure"
+            data-case-tools="WordPress,RTL &amp; Bilingual UI,Navigation UX,Layout Refinement"
+            data-case-url="https://my12creations.com/">
+            <div class="work-card__media">
               <div class="browser-frame">
                 <div class="browser-frame__bar">
                   <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                  <div class="browser-frame__url">zaatar-restaurant &middot; Al Nahda, Sharjah</div>
+                  <div class="browser-frame__url">https://my12creations.com/</div>
                 </div>
                 <div class="browser-frame__viewport">
-                  <div class="ui-preview ui-preview--zaatar" aria-label="Zaatar Restaurant cream and dark-green website preview">
-                    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #DECBB2; padding-bottom: 0.55rem;">
-                      <strong style="letter-spacing: 0.08em; font-size: 0.85rem;">ZAATAR RESTAURANT</strong>
-                      <span style="background: #D72B1E; color: #FFF; padding: 0.2rem 0.55rem; border-radius: 999px; font-size: 0.65rem; font-weight: 700;">FULL MENU</span>
+                  <div class="ui-preview" style="background: linear-gradient(140deg, #F7F8FA 0%, #ECEEF5 100%); color: #0F1115;">
+                    <div style="display: flex; justify-content: space-between; font-weight: 700;">
+                      <span>MY12 CREATIONS</span>
+                      <span style="color: var(--color-accent);">EN / AR RTL</span>
                     </div>
-                    <div style="margin-block: 0.75rem;">
-                      <span style="display: inline-block; background: #0E3B2C; color: #FAF4E8; padding: 0.15rem 0.45rem; border-radius: 4px; font-size: 0.62rem; letter-spacing: 0.06em;">AL NAHDA &middot; SHARJAH</span>
-                      <p style="margin: 0.4rem 0 0; font-size: 1.05rem; font-weight: 800; line-height: 1.15;">Authentic Arabic, Indian &amp; Chinese Dining</p>
-                    </div>
-                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem;">
-                      <div style="background: #FFFDF9; border: 1px solid #E8DCB8; padding: 0.45rem; border-radius: 6px;">
-                        <strong style="display: block; font-size: 0.68rem;">Arabic Grill</strong>
-                        <span style="color: #586156; font-size: 0.62rem;">Shawarma &amp; Mezze</span>
-                      </div>
-                      <div style="background: #FFFDF9; border: 1px solid #E8DCB8; padding: 0.45rem; border-radius: 6px;">
-                        <strong style="display: block; font-size: 0.68rem;">Indian Spice</strong>
-                        <span style="color: #586156; font-size: 0.62rem;">Biryani &amp; Curries</span>
-                      </div>
-                      <div style="background: #FFFDF9; border: 1px solid #E8DCB8; padding: 0.45rem; border-radius: 6px;">
-                        <strong style="display: block; font-size: 0.68rem;">Chinese Wok</strong>
-                        <span style="color: #586156; font-size: 0.62rem;">Noodles &amp; Stir-fry</span>
-                      </div>
+                    <div>
+                      <div style="font-size: 1.15rem; font-weight: 700;">Bilingual Agency Presentation</div>
+                      <div style="margin-top: 0.45rem; font-size: 0.72rem; color: #525866;">WordPress sections &middot; Arabic RTL layout awareness</div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="project-card__body">
+            <div class="work-card__body">
               <div>
-                <div class="project-card__meta">
-                  <span class="tag-badge tag-badge--accent">Website Design</span>
-                  <span class="tag-badge">Hospitality</span>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Bilingual &middot; Client Website</span>
+                  <span class="tag-badge">EN / AR RTL</span>
                 </div>
-                <h3 class="project-card__title">Zaatar Restaurant</h3>
-                <p class="project-card__desc">
-                  Restaurant website presentation for Al Nahda, Sharjah featuring a warm cream and deep
-                  dark-green visual direction, cuisine categories, services, and business information.
-                </p>
+                <h3 class="h3">MY12 Creations</h3>
+                <p class="work-card__desc">WordPress bilingual presentation website considering both English LTR and Arabic RTL alignment flow.</p>
               </div>
-              <div class="project-card__footer">
-                <a href="projects/zaatar-restaurant/index.html" class="text-link">Read Case Study &rarr;</a>
-                <span class="muted" style="font-size: 0.85rem;">Concept &amp; Layout Build</span>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://my12creations.com/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Site &#8599;</a>
               </div>
             </div>
           </article>
 
-          <!-- Project: MY12 Creations -->
-          <article class="project-card reveal">
-            <div class="project-card__media">
+          <!-- 14. Zaatar Restaurant -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="websites"
+            data-case-title="Zaatar Restaurant"
+            data-case-sector="Client Website &middot; Hospitality &amp; Dining (Bahrain)"
+            data-case-summary="WordPress website section work for Zaatar Restaurant highlighting dining atmosphere, categories, and menu presentation."
+            data-case-contrib="Worked on website sections and visual content structure|Improved menu readability and spacing|Checked responsive mobile dining experience"
+            data-case-tools="WordPress,Hospitality UI,Menu Layout,Mobile UX"
+            data-case-url="">
+            <div class="work-card__media">
               <div class="browser-frame">
                 <div class="browser-frame__bar">
                   <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                  <div class="browser-frame__url">https://my12creations.com/ &middot; EN / AR (RTL)</div>
+                  <div class="browser-frame__url">zaatar-restaurant &middot; Bahrain</div>
                 </div>
                 <div class="browser-frame__viewport">
-                  <div class="ui-preview ui-preview--my12" aria-label="MY12 Creations bilingual English and Arabic RTL layout preview">
-                    <div style="display: flex; justify-content: space-between; align-items: center;">
-                      <strong style="font-size: 0.85rem; color: #1E3A8A;">MY12 CREATIONS</strong>
-                      <span style="background: #3A67FF; color: #FFF; padding: 0.18rem 0.5rem; border-radius: 999px; font-size: 0.64rem; font-weight: 700;">EN | &#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</span>
+                  <div class="ui-preview" style="background: linear-gradient(150deg, #27211B 0%, #44372B 100%); color: #FAF6F0;">
+                    <div style="display: flex; justify-content: space-between; font-weight: 700;">
+                      <span>ZAATAR RESTAURANT</span>
+                      <span style="color: #F4C07A;">HOSPITALITY</span>
                     </div>
-                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-block: 0.65rem;">
-                      <div style="background: #FFF; border: 1px solid #DBEAFE; border-radius: 8px; padding: 0.6rem;">
-                        <span style="font-size: 0.62rem; font-weight: 700; color: #3A67FF;">LTR &middot; ENGLISH</span>
-                        <p style="margin: 0.25rem 0 0; font-weight: 700; font-size: 0.78rem;">Structured Navigation &amp; Sections</p>
-                      </div>
-                      <div dir="rtl" lang="ar" style="background: #FFF; border: 1px solid #DBEAFE; border-radius: 8px; padding: 0.6rem; text-align: right;">
-                        <span style="font-size: 0.62rem; font-weight: 700; color: #3A67FF;">RTL &middot; &#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</span>
-                        <p style="margin: 0.25rem 0 0; font-weight: 700; font-size: 0.78rem;">&#1578;&#1589;&#1605;&#1610;&#1605; &#1605;&#1578;&#1608;&#1575;&#1601;&#1602; &#1605;&#1593; &#1575;&#1604;&#1604;&#1594;&#1577; &#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</p>
-                      </div>
-                    </div>
-                    <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
-                      <span style="background: #E0E7FF; color: #1E40AF; padding: 0.15rem 0.45rem; border-radius: 4px; font-size: 0.62rem;">WordPress</span>
-                      <span style="background: #E0E7FF; color: #1E40AF; padding: 0.15rem 0.45rem; border-radius: 4px; font-size: 0.62rem;">RTL Alignment</span>
-                      <span style="background: #E0E7FF; color: #1E40AF; padding: 0.15rem 0.45rem; border-radius: 4px; font-size: 0.62rem;">Page Structure</span>
+                    <div>
+                      <div style="font-family: var(--font-serif); font-style: italic; font-size: 1.4rem;">Dining &amp; Menu Presentation</div>
+                      <div style="margin-top: 0.4rem; font-size: 0.72rem; color: #E2DACD;">WordPress sections &middot; Mobile menu clarity</div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="project-card__body">
+            <div class="work-card__body">
               <div>
-                <div class="project-card__meta">
-                  <span class="tag-badge tag-badge--accent">WordPress</span>
-                  <span class="tag-badge">Bilingual RTL</span>
-                </div>
-                <h3 class="project-card__title">MY12 Creations</h3>
-                <p class="project-card__desc">
-                  WordPress layout and section improvements for Arabic and English presentation, addressing
-                  right-to-left (RTL) alignment, navigation clarity, and page hierarchy.
-                </p>
-              </div>
-              <div class="project-card__footer">
-                <a href="projects/my12-creations/index.html" class="text-link">Read Case Study &rarr;</a>
-                <a href="https://my12creations.com/" target="_blank" rel="noopener noreferrer" class="muted" style="font-size: 0.85rem;">Website Link &#8599;</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project: BNN Chartered Accountants -->
-          <article class="project-card reveal">
-            <div class="project-card__media">
-              <div class="browser-frame">
-                <div class="browser-frame__bar">
-                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                  <div class="browser-frame__url">BNN Chartered Accountants &middot; Corporate Site</div>
-                </div>
-                <div class="browser-frame__viewport">
-                  <div class="ui-preview ui-preview--bnn" aria-label="BNN Chartered Accountants corporate layout preview">
-                    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #CBD5E1; padding-bottom: 0.5rem;">
-                      <strong style="font-size: 0.84rem;">BNN CHARTERED ACCOUNTANTS</strong>
-                      <span style="background: #1E3A8A; color: #FFF; padding: 0.2rem 0.55rem; border-radius: 4px; font-size: 0.64rem;">Schedule Consultation</span>
-                    </div>
-                    <div style="margin-block: 0.6rem;">
-                      <p style="margin: 0; font-weight: 800; font-size: 0.98rem;">Audit, Tax &amp; Corporate Advisory</p>
-                      <p style="margin: 0.25rem 0 0; color: #475569; font-size: 0.7rem;">Consistent brand palette, refined CTA sections, and structured footer navigation.</p>
-                    </div>
-                    <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 0.5rem;">
-                      <div style="background: #FFF; border: 1px solid #CBD5E1; border-radius: 6px; padding: 0.5rem;">
-                        <strong style="font-size: 0.68rem;">CTA &amp; Footer Hierarchy</strong>
-                        <span style="display: block; color: #475569; font-size: 0.62rem;">Brand colour alignment &amp; spacing</span>
-                      </div>
-                      <div style="background: #1E3A8A; color: #FFF; border-radius: 6px; padding: 0.5rem;">
-                        <strong style="font-size: 0.68rem;">Social Graphics</strong>
-                        <span style="display: block; opacity: 0.85; font-size: 0.62rem;">Open Graph &amp; share cards</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div>
-                <div class="project-card__meta">
-                  <span class="tag-badge tag-badge--accent">Website Design</span>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Bahrain &middot; Hospitality</span>
                   <span class="tag-badge">WordPress</span>
-                  <span class="tag-badge">Corporate</span>
                 </div>
-                <h3 class="project-card__title">BNN Chartered Accountants</h3>
-                <p class="project-card__desc">
-                  Corporate visual presentation refinements including brand colour implementation, call-to-action
-                  sections, footer layout improvements, and social sharing graphics.
-                </p>
+                <h3 class="h3">Zaatar Restaurant</h3>
+                <p class="work-card__desc">Restaurant web layout and menu section work designed for straightforward mobile browsing.</p>
               </div>
-              <div class="project-card__footer">
-                <a href="projects/bnn-chartered-accountants/index.html" class="text-link">Read Case Study &rarr;</a>
-                <span class="muted" style="font-size: 0.85rem;">Corporate Redesign Scope</span>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <span class="tag-badge">WordPress Project</span>
               </div>
             </div>
           </article>
 
-          <!-- Project: Meera Animation (Featured Bottom Span for Symmetrical 1+2+2+1 Grid) -->
-          <article class="project-card project-card--featured reveal">
-            <div class="project-card__media">
+          <!-- 15. BNN Chartered Accountants -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="websites"
+            data-case-title="BNN Chartered Accountants"
+            data-case-sector="Client UI &amp; Website Work &middot; Audit, Tax &amp; Advisory"
+            data-case-summary="Clean corporate website and UI design structure for Chartered Accountants presenting audit, tax, and advisory services with trust and clarity."
+            data-case-contrib="Created clean service hierarchy and corporate UI layout|Selected readable typography and balanced spacing|Structured consultation pathways for clients"
+            data-case-tools="UI Design,WordPress Layout,Typography,Corporate Trust"
+            data-case-url="">
+            <div class="work-card__media">
               <div class="browser-frame">
                 <div class="browser-frame__bar">
                   <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                  <div class="browser-frame__url">Meera Animation &middot; Admission Funnel Strategy</div>
+                  <div class="browser-frame__url">bnn-chartered-accountants</div>
                 </div>
                 <div class="browser-frame__viewport">
-                  <div class="ui-preview ui-preview--meera" aria-label="Meera Animation digital marketing funnel preview">
-                    <div style="display: flex; justify-content: space-between; align-items: center;">
-                      <strong style="font-size: 0.82rem; letter-spacing: 0.04em;">MEERA ANIMATION</strong>
-                      <span style="background: #3A67FF; color: #FFF; padding: 0.18rem 0.55rem; border-radius: 999px; font-size: 0.62rem; font-weight: 700;">AGES 16&ndash;25 &middot; INDIA</span>
+                  <div class="ui-preview" style="background: #F4F6FA; color: #0F1115;">
+                    <div style="display: flex; justify-content: space-between; font-weight: 700;">
+                      <span>BNN CHARTERED ACCOUNTANTS</span>
+                      <span style="color: var(--color-accent);">FINANCE UI</span>
                     </div>
-                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; margin-block: 0.65rem;">
-                      <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 6px; padding: 0.5rem;">
-                        <span style="color: #88A6FF; font-size: 0.62rem; font-weight: 700;">01 AWARENESS</span>
-                        <p style="margin: 0.25rem 0 0; font-size: 0.68rem;">Instagram Reels &amp; YouTube Shorts</p>
-                      </div>
-                      <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 6px; padding: 0.5rem;">
-                        <span style="color: #88A6FF; font-size: 0.62rem; font-weight: 700;">02 CAPTURE</span>
-                        <p style="margin: 0.25rem 0 0; font-size: 0.68rem;">Meta Ads &rarr; WhatsApp Funnel</p>
-                      </div>
-                      <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 6px; padding: 0.5rem;">
-                        <span style="color: #88A6FF; font-size: 0.62rem; font-weight: 700;">03 NURTURE</span>
-                        <p style="margin: 0.25rem 0 0; font-size: 0.68rem;">Demo Class &amp; Follow-up</p>
-                      </div>
-                    </div>
-                    <div style="font-size: 0.66rem; color: #CBD5E1;">
-                      3D Animation Course Admissions &middot; Content + Paid Lead Flow
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; margin-top: 0.8rem;">
+                      <div style="background: #FFFFFF; padding: 0.65rem; border: 1px solid #D9DCE3; border-radius: 6px; font-weight: 600;">Audit</div>
+                      <div style="background: #FFFFFF; padding: 0.65rem; border: 1px solid #D9DCE3; border-radius: 6px; font-weight: 600;">Taxation</div>
+                      <div style="background: #FFFFFF; padding: 0.65rem; border: 1px solid #D9DCE3; border-radius: 6px; font-weight: 600;">Advisory</div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="project-card__body">
+            <div class="work-card__body">
               <div>
-                <div class="project-card__meta">
-                  <span class="tag-badge tag-badge--accent">Digital Marketing</span>
-                  <span class="tag-badge">Lead Strategy</span>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Finance &amp; Audit</span>
+                  <span class="tag-badge">Corporate UI</span>
                 </div>
-                <h3 class="project-card__title">Meera Animation</h3>
-                <p class="project-card__desc">
-                  Digital marketing and student admission lead-generation plan for 3D animation courses,
-                  combining career reels, Meta Ads, WhatsApp enquiry flow, and demo class follow-up.
-                </p>
+                <h3 class="h3">BNN Chartered Accountants</h3>
+                <p class="work-card__desc">Structured corporate UI presentation for audit, tax, and business advisory with high trust readability.</p>
               </div>
-              <div class="project-card__footer">
-                <a href="projects/meera-animation/index.html" class="text-link">Read Case Study &rarr;</a>
-                <span class="muted" style="font-size: 0.85rem;">Campaign Blueprint</span>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <span class="tag-badge">UI &amp; Web Layout</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 16. PA Graphics — SEO Case Study Pages (Honest Framing) -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="marketing"
+            data-case-title="PA Graphics — SEO Case Study Pages"
+            data-case-sector="SEO Content &amp; Agency Work &middot; Kasaragod, Kerala"
+            data-case-summary="Created and formatted dedicated SEO case study pages for pagraphics.in to strengthen organic search visibility and showcase agency deliverables cleanly."
+            data-case-contrib="Wrote and structured SEO-focused case study pages for ranking|Organized headings, internal structure, and clean service breakdowns|Note: Focused specifically on SEO case study pages rather than sole creator of the entire agency site"
+            data-case-tools="On-Page SEO,Case Study Pages,Keyword Structuring,WordPress"
+            data-case-url="https://pagraphics.in/">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">https://pagraphics.in/</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <img src="assets/images/project-pagraphics.jpg" alt="PA Graphics SEO case study page preview" width="1200" height="750" loading="lazy">
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">SEO Case Studies</span>
+                  <span class="tag-badge">Search Ranking</span>
+                </div>
+                <h3 class="h3">PA Graphics (SEO Case Studies)</h3>
+                <p class="work-card__desc">Authored and structured SEO case study pages at pagraphics.in built specifically to support search engine ranking.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <a href="https://pagraphics.in/" target="_blank" rel="noopener noreferrer" class="link-btn">Visit Agency &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 17. Meera Animation (Honest: Unconverted Lead Strategy Proposal) -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="marketing"
+            data-case-title="Meera Animation — Strategy &amp; Funnel Proposal"
+            data-case-sector="Unconverted Lead &middot; Digital Strategy &amp; Funnel Pitch"
+            data-case-summary="Prepared a marketing funnel outline, website improvement notes, and promotional content strategy during discovery for Meera Animation. Shared transparently here as an unconverted lead pitch."
+            data-case-contrib="Mapped lead-generation funnel stages and promotional concepts|Reviewed website clarity and audience communication details|Honest transparency: client discovery pitch that did not convert to a paid project"
+            data-case-tools="Funnel Strategy,Client Proposal,Website Review,Content Planning"
+            data-case-url="">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">strategy-pitch &middot; unconverted-lead</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <div class="ui-preview" style="background: #F6F8FC; color: #0F1115;">
+                    <div style="display: flex; justify-content: space-between; font-weight: 700;">
+                      <span>MEERA ANIMATION</span>
+                      <span style="color: #B45309;">UNCONVERTED LEAD</span>
+                    </div>
+                    <div style="margin-top: 0.75rem; font-size: 0.85rem; font-weight: 600;">Funnel &amp; Website Strategy Pitch</div>
+                    <div style="font-size: 0.72rem; color: #525866;">Shared marketing funnel recommendations &amp; content strategy during client pitch.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge">Unconverted Lead</span>
+                  <span class="tag-badge tag-badge--accent">Funnel Pitch</span>
+                </div>
+                <h3 class="h3">Meera Animation (Strategy Pitch)</h3>
+                <p class="work-card__desc">Prepared marketing funnels and website improvement notes during discovery (shared honestly as an unconverted lead).</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <span class="tag-badge">Strategy Proposal</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 18. GreenBonds (Digital Audit & Awareness Strategy Plan) -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="marketing"
+            data-case-title="GreenBonds — Digital Audit &amp; Awareness Plan"
+            data-case-sector="Marketing Audit &amp; Strategy Proposal &middot; Financial Education"
+            data-case-summary="Comprehensive digital audit and Kerala-wide awareness strategy proposed for GreenBonds, covering Malayalam, Manglish, and English Meta, YouTube, and Google Search concepts."
+            data-case-contrib="Audited trust signals—flagging missing mentor profiles and student testimonials|Planned Meta Ads, YouTube Reels &amp; Google Search funnel stages|Localized messaging concepts across Malayalam, Manglish &amp; English"
+            data-case-tools="Marketing Audit,Meta &amp; Google Ads Plan,YouTube Content Strategy,Trust Signals"
+            data-case-url="">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">greenbonds-digital-audit</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <div class="ui-preview" style="background: linear-gradient(145deg, #ECFDF5 0%, #D1FAE5 100%); color: #064E3B;">
+                    <div style="display: flex; justify-content: space-between; font-weight: 700;">
+                      <span>GREENBONDS</span>
+                      <span>AUDIT &amp; STRATEGY</span>
+                    </div>
+                    <div>
+                      <div style="font-size: 1.05rem; font-weight: 700;">Kerala Awareness &amp; Trust Audit</div>
+                      <div style="margin-top: 0.35rem; font-size: 0.72rem;">Malayalam / Manglish / English creatives &middot; Mentor &amp; testimonial audit</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Audit &amp; Strategy</span>
+                  <span class="tag-badge">Education Funnel</span>
+                </div>
+                <h3 class="h3">GreenBonds Digital Audit</h3>
+                <p class="work-card__desc">Kerala-wide awareness strategy concept across Meta, YouTube &amp; Search, including website trust &amp; testimonial gap analysis.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <span class="tag-badge">Strategy Proposal</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 19. Gaming Cafe CRM -->
+          <article class="work-card reveal"
+            data-extra-work hidden
+            data-work-cats="explorations"
+            data-case-title="Gaming Cafe CRM"
+            data-case-sector="Custom CRM Build &middot; Gaming Cafe Management System"
+            data-case-summary="Custom CRM built to help manage gaming cafe operations, player records, station bookings, and daily inquiries in one structured workflow."
+            data-case-contrib="Built a practical Gaming Cafe CRM system tailored for front-desk operations|Organized player accounts, station tracking, and session records clearly|Focused on fast navigation and clean status visibility"
+            data-case-tools="Custom CRM,Operations Workflow,Booking Tracking,Dashboard UI"
+            data-case-url="">
+            <div class="work-card__media">
+              <div class="browser-frame">
+                <div class="browser-frame__bar">
+                  <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-frame__url">gaming-cafe-crm &middot; system</div>
+                </div>
+                <div class="browser-frame__viewport">
+                  <div class="ui-preview" style="background: linear-gradient(145deg, #111622 0%, #1C2538 100%); color: #F5F7FA;">
+                    <div style="display: flex; justify-content: space-between; font-weight: 700;">
+                      <span>GAMING CAFE CRM</span>
+                      <span style="color: #87A7FF;">CUSTOM BUILD</span>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; margin-top: 0.7rem;">
+                      <div style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); border-radius: 6px; padding: 0.5rem;">
+                        <div style="font-size: 0.65rem; font-weight: 700;">STATIONS</div>
+                      </div>
+                      <div style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); border-radius: 6px; padding: 0.5rem;">
+                        <div style="font-size: 0.65rem; font-weight: 700;">MEMBERS</div>
+                      </div>
+                      <div style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); border-radius: 6px; padding: 0.5rem;">
+                        <div style="font-size: 0.65rem; font-weight: 700;">BOOKINGS</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__meta">
+                  <span class="tag-badge tag-badge--accent">Custom CRM Build</span>
+                  <span class="tag-badge">Gaming Cafe</span>
+                </div>
+                <h3 class="h3">Gaming Cafe CRM</h3>
+                <p class="work-card__desc">Custom CRM built for gaming cafe operations&mdash;streamlining station tracking, member records, and bookings.</p>
+              </div>
+              <div class="work-card__footer">
+                <button type="button" class="link-btn" data-open-case>Case Details &rarr;</button>
+                <span class="tag-badge">Custom CRM</span>
               </div>
             </div>
           </article>
         </div>
+
+        <div id="work-load-more-wrap" style="display: flex; justify-content: center; margin-block-start: 2.25rem;">
+          <button type="button" id="load-more-work" class="btn btn--outline" aria-expanded="false">
+            Load More Projects (13 more) &darr;
+          </button>
+        </div>
+
+        <div class="section-cta reveal">
+          <div style="display: grid; gap: 0.3rem;">
+            <span class="eyebrow" style="margin: 0; color: var(--color-accent);">Next Step</span>
+            <p style="margin: 0; font-weight: 600; color: var(--color-ink);">Have a website project or want a free homepage check?</p>
+          </div>
+          <div class="btn-group">
+            <a href="https://wa.me/919567519543?text=Hi%20Abdul%20Kais%2C%20I%20saw%20your%20website%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">WhatsApp Free QC &rarr;</a>
+            <a href="#contact" class="btn btn--outline btn--sm" data-select-service="Website Design / Redesign">Start a Website Project &rarr;</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- SKILLS & EXPERTISE -->
-    <section class="section section--surface" id="skills">
+    <!-- 02. VIDEO EDITING SHOWCASE (FINAL EXPORTS) -->
+    <section class="section" id="video-editing">
       <div class="container">
         <div class="section-header">
           <div class="section-header__copy">
-            <p class="eyebrow">03 &middot; Skills &amp; Capabilities</p>
-            <h2>Honest capabilities across web design, SEO, marketing, and creative tools.</h2>
+            <p class="eyebrow">02 &middot; Video Editing</p>
+            <h2>Commercial &amp; social video editing<br>built to hold attention.</h2>
             <p class="lead">
-              Each skill group is labelled transparently by hands-on depth: Practical Experience,
-              Working Knowledge, or Currently Developing.
+              Remote and cloud-ready commercial video editing using Adobe Premiere Pro and CapCut Desktop&mdash;turning
+              raw footage and product briefs into crisp 9:16 social reels, dynamic typography callouts, and clean sound pacing.
             </p>
           </div>
-          <a href="about/index.html#skills" class="btn btn--outline">Full Skills Breakdown &rarr;</a>
+        </div>
+
+        <div class="videos-grid--4">
+          <article class="video-card reveal">
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/editing/wintouch-v3-poster.jpg" width="540" height="960">
+                <source src="assets/videos/editing/wintouch-v3.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Commercial Ad V3</span>
+              <h3 class="h3">Wintouch Product Ad</h3>
+              <p class="muted" style="margin: 0;">Final exported product advertisement edited with tight cuts, callout pacing, and social framing.</p>
+            </div>
+          </article>
+
+          <article class="video-card reveal">
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/editing/intensecare-poster.jpg" width="540" height="960">
+                <source src="assets/videos/editing/intensecare.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Brand &amp; Care Edit</span>
+              <h3 class="h3">IntenseCare Reel</h3>
+              <p class="muted" style="margin: 0;">Structured promotional edit pairing clean product transitions, color polish, and audio sync.</p>
+            </div>
+          </article>
+
+          <article class="video-card reveal">
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/editing/pa-green-ad-poster.jpg" width="540" height="960">
+                <source src="assets/videos/editing/pa-green-ad.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Campaign Cut</span>
+              <h3 class="h3">Green Promotional Ad</h3>
+              <p class="muted" style="margin: 0;">Short-form vertical commercial cut designed for clear hook retention and social feed impact.</p>
+            </div>
+          </article>
+
+          <article class="video-card reveal">
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/editing/pa-instagram-ad-poster.jpg" width="540" height="960">
+                <source src="assets/videos/editing/pa-instagram-ad.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Instagram Reel Ad</span>
+              <h3 class="h3">Social Promo Edit</h3>
+              <p class="muted" style="margin: 0;">Final social ad cut paced for mobile viewing, brand messaging, and call-to-action visibility.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <div style="display: grid; gap: 0.3rem;">
+            <span class="eyebrow" style="margin: 0; color: var(--color-accent);">Remote Video Editing</span>
+            <p style="margin: 0; font-weight: 600; color: var(--color-ink);">Need clean commercial cuts or social reels edited remotely?</p>
+          </div>
+          <div class="btn-group">
+            <a href="https://wa.me/919567519543?text=Hi%20Abdul%20Kais%2C%20I%20would%20like%20to%20discuss%20video%20editing%20services." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">WhatsApp for Editing &rarr;</a>
+            <a href="#contact" class="btn btn--outline btn--sm" data-select-service="Video Editing (Remote)">Book Video Editing &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. AI VIDEO SHOWCASE (SHOW 3 FIRST + LOAD MORE BUTTON) -->
+    <section class="section section--surface" id="videos">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <p class="eyebrow">03 &middot; AI Video Creation</p>
+            <h2>Scene-based AI reels edited<br>into story-driven visuals.</h2>
+            <p class="lead">
+              Every AI video begins with structured storyboarding, consistent visual prompting, and careful post-production
+              editing. Start with three featured reels below or click Load More to view all six.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow-strip" aria-label="AI Video Production Workflow">
+          <div class="workflow-step">
+            <span class="workflow-step__num">STEP 01</span>
+            <strong>Script &amp; Visual Hook</strong>
+          </div>
+          <div class="workflow-step">
+            <span class="workflow-step__num">STEP 02</span>
+            <strong>Scene Prompts (Google Flow)</strong>
+          </div>
+          <div class="workflow-step">
+            <span class="workflow-step__num">STEP 03</span>
+            <strong>Premiere Pro &amp; CapCut Edit</strong>
+          </div>
+          <div class="workflow-step">
+            <span class="workflow-step__num">STEP 04</span>
+            <strong>Sound Design &amp; Export</strong>
+          </div>
+        </div>
+
+        <div class="videos-grid">
+          <!-- First 3 visible immediately -->
+          <article class="video-card reveal">
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/brand-reel-poster.jpg" width="540" height="960">
+                <source src="assets/videos/brand-reel.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">AI Reel 01</span>
+              <h3 class="h3">Brand Promotional Reel</h3>
+              <p class="muted" style="margin: 0;">Scene-generated AI visuals sequenced and pace-edited for crisp brand storytelling.</p>
+            </div>
+          </article>
+
+          <article class="video-card reveal">
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/studio-reel-poster.jpg" width="540" height="960">
+                <source src="assets/videos/studio-reel.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">AI Reel 02</span>
+              <h3 class="h3">Studio Creative Showcase</h3>
+              <p class="muted" style="margin: 0;">AI visual scenes blended with tight rhythmic cuts, atmospheric lighting, and clear framing.</p>
+            </div>
+          </article>
+
+          <article class="video-card reveal">
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/courtyard-story-poster.jpg" width="540" height="960">
+                <source src="assets/videos/courtyard-story.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">AI Reel 03</span>
+              <h3 class="h3">Courtyard Story Concept</h3>
+              <p class="muted" style="margin: 0;">Environmental character framing and consistent daylight AI scene generation edited to beat.</p>
+            </div>
+          </article>
+
+          <!-- Additional 3 hidden until "Load More AI Videos" clicked -->
+          <article class="video-card" data-extra-video hidden>
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/library-dialogue-poster.jpg" width="540" height="960">
+                <source src="assets/videos/library-dialogue.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">AI Reel 04</span>
+              <h3 class="h3">Dialogue Narrative Scene</h3>
+              <p class="muted" style="margin: 0;">Multi-shot AI storytelling exploring continuity and natural spoken narrative pacing.</p>
+            </div>
+          </article>
+
+          <article class="video-card" data-extra-video hidden>
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/campus-campaign-poster.jpg" width="540" height="960">
+                <source src="assets/videos/campus-campaign.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">AI Reel 05</span>
+              <h3 class="h3">Campus Campaign Visual</h3>
+              <p class="muted" style="margin: 0;">Education and youth campaign concept crafted from multi-prompt AI scenes.</p>
+            </div>
+          </article>
+
+          <article class="video-card" data-extra-video hidden>
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/videos/civic-awareness-poster.jpg" width="540" height="960">
+                <source src="assets/videos/civic-awareness.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">AI Reel 06</span>
+              <h3 class="h3">Civic Awareness Reel</h3>
+              <p class="muted" style="margin: 0;">Public message visual story edited for strong visual hook and immediate message comprehension.</p>
+            </div>
+          </article>
+        </div>
+
+        <div style="display: flex; justify-content: center; margin-block-start: 2.25rem;">
+          <button type="button" id="load-more-ai-videos" class="btn btn--outline" aria-expanded="false">
+            Load More AI Videos (3 more) &darr;
+          </button>
+        </div>
+
+        <div class="qc-banner reveal" style="margin-block-start: 2.75rem;">
+          <div style="display: grid; gap: 0.45rem;">
+            <span class="eyebrow" style="margin: 0; color: var(--color-accent);">AI Video &amp; Commercial Reels</span>
+            <p style="margin: 0; font-weight: 600; color: var(--color-ink);">
+              Need an engaging AI video or promotional reel for your business? Tell me your product or story idea and let's turn it into scroll-stopping content.
+            </p>
+          </div>
+          <div class="btn-group">
+            <a href="https://wa.me/919567519543?text=Hi%20Abdul%20Kais%2C%20I%20would%20like%20to%20discuss%20creating%20an%20AI%20video%20for%20my%20brand." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">WhatsApp for AI Video &rarr;</a>
+            <a href="#contact" class="btn btn--outline btn--sm" data-select-service="AI Video Creation">Book AI Video Project &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. POSTERS DESIGNED & CANVA CREATIVES -->
+    <section class="section" id="posters">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <p class="eyebrow">04 &middot; Poster &amp; Graphic Design</p>
+            <h2>High-impact social &amp; promotional<br>posters designed for clarity.</h2>
+            <p class="lead">
+              A selection of posters I designed for social media promotions, local restaurants, video editing offers,
+              and high-converting Canva brand graphics.
+            </p>
+          </div>
+        </div>
+
+        <div class="posters-grid">
+          <article class="poster-card reveal">
+            <div class="poster-card__media">
+              <img src="assets/images/posters/poster-homepage-qc.jpg" alt="Free Homepage QC Audit Promotional Poster designed in Canva" width="1080" height="1350" loading="lazy">
+            </div>
+            <div class="poster-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Canva Promo Poster</span>
+              <h3 class="h3">Free Homepage QC Audit</h3>
+              <p class="muted" style="margin: 0;">Editorial promo poster created in Canva highlighting free website homepage quality checks.</p>
+            </div>
+          </article>
+
+          <article class="poster-card reveal">
+            <div class="poster-card__media">
+              <img src="assets/images/posters/poster-ai-video-studio.jpg" alt="AI Videos and Pro Editing Promotional Poster designed in Canva" width="1080" height="1350" loading="lazy">
+            </div>
+            <div class="poster-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Canva Creative Poster</span>
+              <h3 class="h3">AI Videos &amp; Pro Editing</h3>
+              <p class="muted" style="margin: 0;">Brand graphic designed in Canva showcasing AI scene generation plus Premiere Pro post-production.</p>
+            </div>
+          </article>
+
+          <article class="poster-card reveal">
+            <div class="poster-card__media">
+              <img src="assets/images/posters/poster-ai-video-editor.jpg" alt="What AI Can't Replace in Video Creation Poster" width="686" height="1024" loading="lazy">
+            </div>
+            <div class="poster-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Concept Poster</span>
+              <h3 class="h3">What AI Can't Replace?</h3>
+              <p class="muted" style="margin: 0;">High-contrast creative poster comparing raw AI output against strategic human video editing.</p>
+            </div>
+          </article>
+
+          <article class="poster-card reveal">
+            <div class="poster-card__media">
+              <img src="assets/images/posters/poster-royal-quba.jpg" alt="Royal Quba Peri Peri Alfham Restaurant Promotional Poster" width="819" height="1024" loading="lazy">
+            </div>
+            <div class="poster-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Restaurant Ad</span>
+              <h3 class="h3">Royal Quba &mdash; Peri Peri Alfham</h3>
+              <p class="muted" style="margin: 0;">Commercial food campaign poster for Kumbala restaurant highlighting free delivery and contact info.</p>
+            </div>
+          </article>
+
+          <article class="poster-card reveal">
+            <div class="poster-card__media">
+              <img src="assets/images/posters/poster-website-design.jpg" alt="Website Design Service Poster exported from Canva" width="1080" height="1350" loading="lazy">
+            </div>
+            <div class="poster-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Canva Portfolio Poster</span>
+              <h3 class="h3">Website Design Showcase</h3>
+              <p class="muted" style="margin: 0;">Clean Canva promotional design showcasing structured web layout and digital brand positioning.</p>
+            </div>
+          </article>
+
+          <article class="poster-card reveal">
+            <div class="poster-card__media">
+              <img src="assets/images/posters/poster-longpower-carousel.jpg" alt="Longpower Automotive Social Carousel Design Cover in Canva" width="1080" height="1350" loading="lazy">
+            </div>
+            <div class="poster-card__body">
+              <span class="tag-badge tag-badge--accent" style="justify-self: start;">Canva Carousel</span>
+              <h3 class="h3">Longpower Auto Carousel</h3>
+              <p class="muted" style="margin: 0;">Cover slide from an educational Instagram carousel built in Canva for automotive battery specs.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <div style="display: grid; gap: 0.3rem;">
+            <span class="eyebrow" style="margin: 0; color: var(--color-accent);">Poster &amp; Social Creatives</span>
+            <p style="margin: 0; font-weight: 600; color: var(--color-ink);">Need promotional posters or social carousels designed for your brand?</p>
+          </div>
+          <div class="btn-group">
+            <a href="https://wa.me/919567519543?text=Hi%20Abdul%20Kais%2C%20I%20would%20like%20custom%20posters%20designed%20for%20my%20brand." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Order Poster on WhatsApp &rarr;</a>
+            <a href="#contact" class="btn btn--outline btn--sm" data-select-service="AI Poster Designing">Request Poster Design &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. ABOUT, EXPERIENCE & EDUCATION -->
+    <section class="section section--surface" id="about">
+      <div class="container">
+        <div class="split-2">
+          <div>
+            <p class="eyebrow">05 &middot; About &amp; Journey</p>
+            <h2>Combining clean web design,<br>practical SEO &amp; creative media.</h2>
+            <p class="lead" style="margin-top: 1.15rem;">
+              Based in Kumbala, Kasaragod, Kerala, I work across web design, digital marketing, and video editing
+              without relying on exaggerated claims. My focus is translating real client requirements into structured
+              WordPress &amp; Shopify websites, practical on-page SEO, and scroll-stopping video/poster content.
+            </p>
+            <p class="muted" style="margin-top: 1rem;">
+              Alongside client work as a freelancer and under agency collaboration, I focus on combining practical
+              website execution, marketing research, and engaging social content.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-card reveal">
+              <div>
+                <span class="tag-badge tag-badge--accent">1+ Year Experience</span>
+                <h3 class="h3" style="margin-top: 0.6rem;">PA Graphics &amp; Freelance</h3>
+                <p class="muted" style="margin: 0.25rem 0 0;">Web Designer &middot; Kasaragod, Kerala</p>
+              </div>
+              <div>
+                <strong>Key Responsibilities</strong>
+                <ul>
+                  <li>Designed and structured WordPress websites with Elementor, WPBakery, Salient &amp; WooCommerce.</li>
+                  <li>Turned client content docs into clean multi-device layouts and responsive sections.</li>
+                  <li>Performed basic on-page SEO, metadata setup, and authored SEO case study pages.</li>
+                  <li>Delivered commercial video cuts, social posters, and AI-assisted promotional reels.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-card reveal">
+              <div>
+                <span class="tag-badge">Strategy &amp; Systems</span>
+                <h3 class="h3" style="margin-top: 0.6rem;">Marketing &amp; Client Workflow</h3>
+                <p class="muted" style="margin: 0.25rem 0 0;">Freelance Strategy &amp; CRM</p>
+              </div>
+              <div>
+                <strong>Core Focus</strong>
+                <ul>
+                  <li>Developed marketing proposals, client discovery briefs, and campaign strategy docs.</li>
+                  <li>Planned Instagram Reels hooks, content calendars, and Kerala-focused ad ideas.</li>
+                  <li>Built custom CRM interfaces and HubSpot CRM tracking structures for operations.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-card reveal">
+              <div>
+                <span class="tag-badge">Education</span>
+                <h3 class="h3" style="margin-top: 0.6rem;">SGOU BBA &amp; Certifications</h3>
+                <p class="muted" style="margin: 0.25rem 0 0;">Continuous Study</p>
+              </div>
+              <div>
+                <strong>Academic Path</strong>
+                <ul>
+                  <li><strong>BBA (Digital Marketing, 2nd Sem):</strong> Sree Narayana Guru Open University (SGOU) &mdash; 2025&ndash;2029 (Pursuing).</li>
+                  <li><strong>Digital Marketing Certification:</strong> Institute of Digital Skills (IOD), Kasaragod (Sep 2025).</li>
+                  <li><strong>Higher Secondary (+2 Commerce):</strong> G.H.S.S Kumbala (2023&ndash;2025).</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="section-cta reveal">
+          <div style="display: grid; gap: 0.3rem;">
+            <span class="eyebrow" style="margin: 0; color: var(--color-accent);">Work With Me</span>
+            <p style="margin: 0; font-weight: 600; color: var(--color-ink);">Looking for a web designer and digital marketer for your next project?</p>
+          </div>
+          <div class="btn-group">
+            <a href="#contact" class="btn btn--primary btn--sm" data-select-service="Freelance / Job Opportunity">Let's Work Together &rarr;</a>
+            <a href="https://www.linkedin.com/in/abdul-kais-a43859371/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Connect on LinkedIn &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. SKILLS, TOOLS & 6-STEP MARKETING PROCESS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <p class="eyebrow">06 &middot; Skills, Tools &amp; Workflow</p>
+            <h2>Practical capabilities across<br>web, marketing &amp; AI tools.</h2>
+            <p class="lead">
+              Organized honestly by active hands-on experience versus tools I am continuing to develop through real projects and coursework.
+            </p>
+          </div>
         </div>
 
         <div class="cards-grid-2">
           <article class="editorial-card reveal">
             <div class="editorial-card__head">
-              <div>
-                <p class="eyebrow" style="margin-bottom: 0.35rem;">Category 01</p>
-                <h3>Website Design &amp; Development</h3>
-              </div>
+              <h3 class="h3">Website &amp; E-Commerce</h3>
               <span class="tag-badge tag-badge--accent">Practical Experience</span>
             </div>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              Day-to-day experience converting client briefs into responsive, structured business, corporate,
-              and e-commerce websites.
-            </p>
+            <p class="muted" style="margin: 0;">Structuring responsive business websites and online storefronts from supplied briefs.</p>
             <ul class="chip-list">
               <li class="chip">WordPress</li>
               <li class="chip">Elementor</li>
               <li class="chip">WPBakery</li>
-              <li class="chip">Salient Theme</li>
+              <li class="chip">Salient</li>
               <li class="chip">WooCommerce</li>
               <li class="chip">Shopify</li>
-              <li class="chip">Shopify Theme Customisation</li>
-              <li class="chip">HTML &amp; CSS (Working Knowledge)</li>
-              <li class="chip">Responsive Web Design</li>
-              <li class="chip">Website UI/UX Improvements</li>
+              <li class="chip">Shopify Theme Edits</li>
+              <li class="chip">HTML &amp; Basic CSS</li>
+              <li class="chip">Responsive UI/UX</li>
+              <li class="chip">Homepage QC</li>
             </ul>
           </article>
 
           <article class="editorial-card reveal">
             <div class="editorial-card__head">
-              <div>
-                <p class="eyebrow" style="margin-bottom: 0.35rem;">Category 02</p>
-                <h3>Digital Marketing &amp; SEO</h3>
-              </div>
+              <h3 class="h3">Digital Marketing &amp; SEO</h3>
               <span class="tag-badge">Working Knowledge</span>
             </div>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              Trained at IOD Kasaragod with applied on-page SEO work on client sites and foundational Meta Ads
-              campaign setup.
-            </p>
+            <p class="muted" style="margin: 0;">Search foundations, content calendars, campaign strategy, and client pipeline documentation.</p>
             <ul class="chip-list">
-              <li class="chip">Search Engine Optimisation</li>
               <li class="chip">On-Page SEO</li>
-              <li class="chip">Basic Technical SEO</li>
+              <li class="chip">Shopify SEO</li>
               <li class="chip">Keyword Research</li>
               <li class="chip">Rank Math</li>
               <li class="chip">Google Search Console</li>
-              <li class="chip">Google Analytics 4</li>
-              <li class="chip">Meta Ads</li>
-              <li class="chip">Lead Generation</li>
-              <li class="chip">Social Media Marketing</li>
+              <li class="chip">GA4</li>
+              <li class="chip">Meta Business / Meta Ads</li>
+              <li class="chip">Google Ads Concepts</li>
+              <li class="chip">HubSpot CRM</li>
+              <li class="chip">Google Sheets</li>
             </ul>
           </article>
 
           <article class="editorial-card reveal">
             <div class="editorial-card__head">
-              <div>
-                <p class="eyebrow" style="margin-bottom: 0.35rem;">Category 03</p>
-                <h3>Creative &amp; Design Tools</h3>
-              </div>
-              <span class="tag-badge">Working / Developing</span>
+              <h3 class="h3">Video Editing &amp; Visual Design</h3>
+              <span class="tag-badge tag-badge--accent">Practical &amp; Creative</span>
             </div>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              Visual asset preparation with Canva and Photoshop, alongside actively developing video editing
-              and motion graphics workflows.
-            </p>
+            <p class="muted" style="margin: 0;">Editing commercial reels, promotional social posts, posters, and graded thumbnails.</p>
             <ul class="chip-list">
-              <li class="chip">Canva (Working Knowledge)</li>
-              <li class="chip">Adobe Photoshop (Working Knowledge)</li>
-              <li class="chip">Adobe Premiere Pro (Developing)</li>
-              <li class="chip">Adobe After Effects (Developing)</li>
+              <li class="chip">Adobe Premiere Pro</li>
+              <li class="chip">CapCut Desktop</li>
+              <li class="chip">Canva</li>
+              <li class="chip">Adobe Photoshop</li>
+              <li class="chip">Adobe Lightroom</li>
+              <li class="chip">Adobe After Effects</li>
+              <li class="chip">OBS Studio</li>
+              <li class="chip">YouTube &amp; Instagram</li>
             </ul>
           </article>
 
           <article class="editorial-card reveal">
             <div class="editorial-card__head">
-              <div>
-                <p class="eyebrow" style="margin-bottom: 0.35rem;">Category 04</p>
-                <h3>AI-Powered Creative Workflows</h3>
-              </div>
-              <span class="tag-badge">Working / Developing</span>
+              <h3 class="h3">AI Workflows &amp; Research</h3>
+              <span class="tag-badge">Currently Developing</span>
             </div>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              Structured script-to-scene workflows using ChatGPT, Gemini, and Google Flow for consistent characters,
-              environments, and promotional assets.
-            </p>
+            <p class="muted" style="margin: 0;">Combining generative AI visuals and prompt workflows with human pacing and strategy.</p>
             <ul class="chip-list">
-              <li class="chip">AI-Assisted Image Creation</li>
-              <li class="chip">AI Video Generation Workflows</li>
-              <li class="chip">AI-Assisted Promotional Content</li>
-              <li class="chip">AI-Supported Creative Production</li>
+              <li class="chip">Google Flow</li>
+              <li class="chip">Gemini</li>
+              <li class="chip">ChatGPT</li>
+              <li class="chip">AI Video Generation</li>
+              <li class="chip">AI Poster Prompts</li>
+              <li class="chip">Competitor Audits</li>
+              <li class="chip">Customer Personas</li>
+              <li class="chip">Marketing Briefs</li>
             </ul>
           </article>
         </div>
-      </div>
-    </section>
 
-    <!-- EXPERIENCE TIMELINE -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-header__copy">
-            <p class="eyebrow">04 &middot; Experience</p>
-            <h2>Work history grounded in real client delivery.</h2>
+        <div style="margin-block-start: 3rem;">
+          <p class="eyebrow">Marketing &amp; Creative Process</p>
+          <div class="cards-grid-3">
+            <div class="editorial-card">
+              <span class="workflow-step__num">01</span>
+              <h3 class="h3">Research</h3>
+              <p class="muted" style="margin: 0;">Review industry competitors, search keywords, and audience behavior before proposing deliverables.</p>
+            </div>
+            <div class="editorial-card">
+              <span class="workflow-step__num">02</span>
+              <h3 class="h3">Understand Business</h3>
+              <p class="muted" style="margin: 0;">Gather client requirements cleanly to understand margins, trust gaps, and brand tone.</p>
+            </div>
+            <div class="editorial-card">
+              <span class="workflow-step__num">03</span>
+              <h3 class="h3">Develop Strategy</h3>
+              <p class="muted" style="margin: 0;">Outline funnel steps, homepage priorities, or social content pillars aligned with goals.</p>
+            </div>
+            <div class="editorial-card">
+              <span class="workflow-step__num">04</span>
+              <h3 class="h3">Plan &amp; Create</h3>
+              <p class="muted" style="margin: 0;">Design layouts, edit commercial reels, build Canva posters, or produce AI scene sequences.</p>
+            </div>
+            <div class="editorial-card">
+              <span class="workflow-step__num">05</span>
+              <h3 class="h3">Implement</h3>
+              <p class="muted" style="margin: 0;">Publish WordPress/Shopify builds, set on-page SEO tags, and deliver platform-ready assets.</p>
+            </div>
+            <div class="editorial-card">
+              <span class="workflow-step__num">06</span>
+              <h3 class="h3">Analyze &amp; Improve</h3>
+              <p class="muted" style="margin: 0;">Check Search Console, mobile responsiveness, and user friction to iterate thoughtfully.</p>
+            </div>
           </div>
-          <a href="about/index.html#education" class="btn btn--outline">Education &amp; Background &rarr;</a>
         </div>
 
-        <div class="timeline">
-          <article class="timeline-card reveal">
-            <div>
-              <p class="timeline-card__period">February 2025 &ndash; Present</p>
-              <h3>PA Graphics</h3>
-              <p class="muted" style="margin: 0.25rem 0 0;">Web Designer &middot; Kasaragod, Kerala</p>
-            </div>
-            <div>
-              <p style="margin: 0; font-weight: 600;">
-                Contributed to approximately 15&ndash;20 WordPress websites and 2 Shopify stores across business,
-                corporate, portfolio, and e-commerce projects.
-              </p>
-              <ul>
-                <li>Design and update responsive client websites from supplied content briefs and project requirements.</li>
-                <li>Build and refine sections using Elementor, WPBakery, and the Salient theme, plus WooCommerce and Shopify theme customisations.</li>
-                <li>Improve typography, spacing, colour contrast, menus, forms, and cross-device responsiveness.</li>
-                <li>Apply foundational on-page SEO practices including heading hierarchy, metadata, image alt text, and image optimisation.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-card reveal">
-            <div>
-              <p class="timeline-card__period">2024 &middot; 1 Month</p>
-              <h3>Avocado Design Studio</h3>
-              <p class="muted" style="margin: 0.25rem 0 0;">Digital Marketing Intern &middot; Kasaragod, Kerala</p>
-            </div>
-            <div>
-              <p style="margin: 0; font-weight: 600;">
-                Course-based internship completed alongside digital marketing training.
-              </p>
-              <ul>
-                <li>Practised keyword research and foundational on-page SEO checks.</li>
-                <li>Created and ran two Meta ads for learning purposes, gaining hands-on exposure to campaign objectives, audience selection, ad creatives, and basic setup.</li>
-              </ul>
-            </div>
-          </article>
+        <div class="section-cta reveal">
+          <div style="display: grid; gap: 0.3rem;">
+            <span class="eyebrow" style="margin: 0; color: var(--color-accent);">Strategy &amp; Execution</span>
+            <p style="margin: 0; font-weight: 600; color: var(--color-ink);">Ready to apply WordPress, Shopify SEO, or content strategy to your brand?</p>
+          </div>
+          <div class="btn-group">
+            <a href="#contact" class="btn btn--primary btn--sm" data-select-service="On-Page SEO & Marketing Strategy">Request Marketing &amp; SEO Plan &rarr;</a>
+            <a href="https://wa.me/919567519543?text=Hi%20Abdul%20Kais%2C%20I%20would%20like%20to%20discuss%20SEO%20and%20digital%20marketing%20for%20my%20business." target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Message on WhatsApp &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES OVERVIEW -->
+    <!-- 07. SERVICES (SEPARATE CARDS) & FAQ -->
     <section class="section section--surface" id="services">
       <div class="container">
         <div class="section-header">
           <div class="section-header__copy">
-            <p class="eyebrow">05 &middot; Services</p>
-            <h2>Practical web and digital solutions for growing businesses.</h2>
+            <p class="eyebrow">07 &middot; How I Can Help</p>
+            <h2>How I can help<br>your website or brand.</h2>
             <p class="lead">
-              Clear scopes built around usability, clean visual presentation, and search-ready structure.
+              Dedicated services across web design, free homepage QC checks, WordPress &amp; Shopify optimization,
+              video editing, AI content, and digital marketing strategy.
             </p>
           </div>
-          <a href="services/index.html" class="btn btn--outline">Explore All Services &rarr;</a>
         </div>
 
-        <div class="cards-grid-3">
+        <div class="cards-grid-4">
           <article class="editorial-card reveal">
-            <div class="icon-box icon-box--accent" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             </div>
-            <h3>Website Design</h3>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              Modern, responsive, and user-friendly websites tailored for businesses, institutions, and personal brands.
-            </p>
+            <h3 class="h3">Website Design</h3>
+            <p class="muted" style="margin: 0;">Modern, responsive homepage and landing layouts structured with clear hierarchy, readable spacing, and intentional CTAs.</p>
+          </article>
+
+          <article class="editorial-card reveal" style="border-color: var(--color-accent-border);">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3 class="h3">Free Website Homepage QC</h3>
+            <p class="muted" style="margin: 0;">Are you sure your homepage looks right? I check your homepage for free and point out UX, mobile, or layout mistakes you can fix.</p>
           </article>
 
           <article class="editorial-card reveal">
-            <div class="icon-box icon-box--accent" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Z"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/></svg>
             </div>
-            <h3>WordPress Development</h3>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              WordPress website creation, Elementor and WPBakery page building, WooCommerce setup, and layout upgrades.
-            </p>
+            <h3 class="h3">WordPress Development</h3>
+            <p class="muted" style="margin: 0;">Practical WordPress builds using Elementor, WPBakery, Salient, and WooCommerce tailored from your content documents.</p>
           </article>
 
           <article class="editorial-card reveal">
-            <div class="icon-box icon-box--accent" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
             </div>
-            <h3>Shopify Website Design</h3>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              Shopify store presentation, product and collection organisation, navigation, and theme customisation.
-            </p>
+            <h3 class="h3">SEO &amp; Shopify Optimization</h3>
+            <p class="muted" style="margin: 0;">On-page SEO, clean headings, Rank Math, Search Console checks, and Shopify product title &amp; store layout optimization.</p>
           </article>
 
           <article class="editorial-card reveal">
-            <div class="icon-box icon-box--accent" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
             </div>
-            <h3>Search Engine Optimisation</h3>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              On-page SEO, clean heading hierarchy, metadata, keyword research, Rank Math, Search Console, and GA4 setup.
-            </p>
+            <h3 class="h3">AI Video Creator &amp; Editor</h3>
+            <p class="muted" style="margin: 0;">Scene-based AI commercials and reels blending Google Flow &amp; Gemini prompts with rhythmic Premiere Pro storytelling.</p>
           </article>
 
           <article class="editorial-card reveal">
-            <div class="icon-box icon-box--accent" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polygon points="10 11 15 14 10 17 10 11"/></svg>
             </div>
-            <h3>Digital Marketing</h3>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              Social media marketing, Meta Ads setup, and practical WhatsApp or enquiry-based lead generation flows.
-            </p>
+            <h3 class="h3">Video Editor (Remote)</h3>
+            <p class="muted" style="margin: 0;">Cloud-based editing for Instagram reels, product promos, and social ads using Premiere Pro and CapCut Desktop.</p>
           </article>
 
           <article class="editorial-card reveal">
-            <div class="icon-box icon-box--accent" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15 8.5 22 9.3 17 14 18.5 21 12 17.5 5.5 21 7 14 2 9.3 9 8.5 12 2"/></svg>
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
             </div>
-            <h3>Creative Content</h3>
-            <p class="muted" style="margin: 0; font-size: 0.92rem;">
-              Promotional creatives, social media graphics, and AI-assisted visual content, with video editing and motion graphics offered as developing services.
-            </p>
+            <h3 class="h3">AI Poster Designing</h3>
+            <p class="muted" style="margin: 0;">Clean, scannable social posters, restaurant offers, carousel slides, and ad creatives using Canva and AI visuals.</p>
           </article>
+
+          <article class="editorial-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <h3 class="h3">Marketing &amp; Lead Strategy</h3>
+            <p class="muted" style="margin: 0;">Instagram content calendars, Meta &amp; Google Ads planning, audience personas, and trust-focused funnel audits.</p>
+          </article>
+        </div>
+
+        <div style="margin-block-start: 3.5rem;" class="container--narrow">
+          <div style="margin-block-end: 1.5rem;">
+            <p class="eyebrow">Frequently Asked Questions</p>
+            <h3 class="h2">Quick answers before we start.</h3>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" name="faq">
+              <summary>What is included in your Free Homepage QC check?</summary>
+              <div class="faq-item__body">
+                I check your homepage for free&mdash;covering first-impression clarity, mobile alignment bugs, broken contrast or spacing, heading structure, and unclear call-to-action flows&mdash;and send you a concise note on what can be improved. Just send your URL on WhatsApp or via the form below.
+              </div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary>How is Website Design different from Free Homepage QC?</summary>
+              <div class="faq-item__body">
+                Free Homepage QC is a diagnostic review where I spot existing homepage mistakes and send actionable notes. Website Design &amp; WordPress Development is full page design, redesign, section building, or Shopify setup implemented directly on your live site.
+              </div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary>Do you work remotely with agencies and businesses outside Kerala?</summary>
+              <div class="faq-item__body">
+                Yes. Over 10 of the client websites I worked on are UAE-based businesses alongside projects in Bahrain and India. I collaborate smoothly over WhatsApp, email, Google Drive/Cloud links, and WordPress/Shopify access.
+              </div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary>How do you produce your AI videos and commercial edits?</summary>
+              <div class="faq-item__body">
+                I start with a clear narrative hook, generate cohesive visual scenes using Google Flow and Gemini, and edit every final reel inside Adobe Premiere Pro or CapCut Desktop with paced cuts, captions, sound design, and color polish.
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <div class="section-cta reveal">
+          <div style="display: grid; gap: 0.3rem;">
+            <span class="eyebrow" style="margin: 0; color: var(--color-accent);">Free Quality Check or Build</span>
+            <p style="margin: 0; font-weight: 600; color: var(--color-ink);">Choose a service or send your homepage URL for a free quality check.</p>
+          </div>
+          <div class="btn-group">
+            <a href="https://wa.me/919567519543?text=Hi%20Abdul%20Kais%2C%20I%20want%20to%20get%20started%20with%20one%20of%20your%20services." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">WhatsApp Free QC &rarr;</a>
+            <a href="#contact" class="btn btn--outline btn--sm" data-select-service="Free Homepage QC Review">Send Project Inquiry &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ ACCORDION -->
-    <section class="section">
-      <div class="container--narrow">
-        <div class="section-header" style="margin-bottom: 2rem;">
-          <div class="section-header__copy">
-            <p class="eyebrow">06 &middot; Common Questions</p>
-            <h2>How we can work together.</h2>
-          </div>
-        </div>
-
-        <section class="faq-list" aria-label="Frequently asked questions">
-          <details class="faq-item" name="home-faq">
-            <summary>What types of websites do you build?</summary>
-            <div class="faq-item__body">
-              I primarily design and build business, corporate, portfolio, educational, and e-commerce websites
-              using WordPress (Elementor, WPBakery, Salient, WooCommerce) and Shopify theme customisation.
-            </div>
-          </details>
-
-          <details class="faq-item" name="home-faq">
-            <summary>Can you improve an existing website instead of rebuilding from scratch?</summary>
-            <div class="faq-item__body">
-              Yes. Much of my studio work involves refining layouts, fixing desktop/tablet/mobile responsiveness,
-              improving visual hierarchy and typography, updating sections, and applying clean on-page SEO.
-            </div>
-          </details>
-
-          <details class="faq-item" name="home-faq">
-            <summary>What is included in your SEO work?</summary>
-            <div class="faq-item__body">
-              I handle foundational on-page SEO: keyword research, logical heading structure, page titles and meta
-              descriptions, image alt text and compression, Rank Math setup, and connecting Google Search Console and GA4.
-            </div>
-          </details>
-
-          <details class="faq-item" name="home-faq">
-            <summary>Are you available for freelance projects or full-time roles?</summary>
-            <div class="faq-item__body">
-              Yes. I am based in Kumbala, Kasaragod, Kerala and open to freelance website projects, remote collaborations,
-              and web design or junior digital marketing opportunities.
-            </div>
-          </details>
-        </section>
-      </div>
-    </section>
-
-    <!-- DARK CONTACT CTA BAND -->
-    <section class="section--contrast">
+    <!-- 08. CONTACT SECTION -->
+    <section class="section" id="contact">
       <div class="container">
-        <div class="cta-band">
-          <div style="display: grid; gap: 1.25rem;">
-            <p class="eyebrow" style="color: #9BB4FF; margin: 0;">Let's Collaborate</p>
-            <h2 style="color: #FFFFFF;">Need a clean website or practical digital setup for your business?</h2>
-            <p style="margin: 0; color: #B4B8C2; max-inline-size: 56ch;">
-              Share your project brief, existing website link, or role details. I respond promptly by email or WhatsApp.
+        <div class="contact-grid">
+          <div style="display: grid; gap: 1.25rem; align-content: start;">
+            <p class="eyebrow">08 &middot; Contact &amp; Free Homepage QC</p>
+            <h2>Ready to improve your<br>website or content?</h2>
+            <p class="lead">
+              Share your website URL for a free homepage QC audit, or reach out for WordPress/Shopify builds,
+              remote video editing, AI video reels, Canva posters, or freelance/agency collaborations.
             </p>
-            <div class="btn-group">
-              <a href="contact/index.html" class="btn btn--contrast-primary">Start a Conversation &rarr;</a>
-              <a href="projects/index.html" class="btn btn--contrast-outline">Browse Case Studies</a>
+
+            <div class="editorial-card" style="padding: 1.5rem;">
+              <strong style="font-size: 0.95rem;">Direct Channels</strong>
+              <ul class="chip-list" style="margin-top: 0.35rem; gap: 0.65rem;">
+                <li><a href="mailto:abdullkais.a@gmail.com" class="chip" style="text-decoration: none;">Email: abdullkais.a@gmail.com</a></li>
+                <li><a href="https://wa.me/919567519543" target="_blank" rel="noopener noreferrer" class="chip" style="text-decoration: none;">WhatsApp: +91 95675 19543</a></li>
+                <li><a href="https://www.linkedin.com/in/abdul-kais-a43859371/" target="_blank" rel="noopener noreferrer" class="chip" style="text-decoration: none;">LinkedIn Profile</a></li>
+              </ul>
+              <p class="muted" style="margin: 0.4rem 0 0;">Kumbala, Kasaragod, Kerala, India &middot; Available Remotely</p>
             </div>
           </div>
 
-          <div class="cta-band__stats">
-            <div class="cta-stat">
-              <span class="cta-stat__value">WordPress</span>
-              <span class="cta-stat__label">Elementor, WPBakery, Salient &amp; WooCommerce</span>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div style="display: grid; gap: 0.25rem;">
+              <h3 class="h3">Send a Message</h3>
+              <p class="muted" style="margin: 0;">All fields marked with * are required. Send via Email or open directly in WhatsApp.</p>
             </div>
-            <div class="cta-stat">
-              <span class="cta-stat__value">Shopify</span>
-              <span class="cta-stat__label">Store layout &amp; theme customisation</span>
+
+            <div class="form-field">
+              <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-name" name="name" data-label="name" class="form-control" autocomplete="name" required aria-describedby="contact-name-error">
+              <span id="contact-name-error" class="form-error"></span>
             </div>
-            <div class="cta-stat">
-              <span class="cta-stat__value">On-Page SEO</span>
-              <span class="cta-stat__label">Rank Math, Search Console &amp; GA4</span>
+
+            <div class="form-field">
+              <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="contact-email" name="email" data-label="email address" class="form-control" inputmode="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" required aria-describedby="contact-email-error">
+              <span id="contact-email-error" class="form-error"></span>
             </div>
-            <div class="cta-stat">
-              <span class="cta-stat__value">Kerala, India</span>
-              <span class="cta-stat__label">Kasaragod &middot; Available remotely</span>
+
+            <div class="form-field">
+              <label for="contact-service">What do you need? <span aria-hidden="true">*</span></label>
+              <select id="contact-service" name="service" data-label="service selection" class="form-control" required aria-describedby="contact-service-error">
+                <option value="">Choose an option...</option>
+                <option value="Free Homepage QC Review">Free Homepage QC Review</option>
+                <option value="Website Design / Redesign">Website Design / Redesign</option>
+                <option value="WordPress Website Development">WordPress Website Development</option>
+                <option value="Shopify Store Design &amp; Optimization">Shopify Store Design &amp; Optimization</option>
+                <option value="On-Page SEO &amp; Marketing Strategy">On-Page SEO &amp; Marketing Strategy</option>
+                <option value="Video Editing (Remote)">Video Editing (Remote)</option>
+                <option value="AI Video Creation">AI Video Creation</option>
+                <option value="AI Poster Designing">AI Poster Designing</option>
+                <option value="Freelance / Job Opportunity">Freelance / Job Opportunity</option>
+              </select>
+              <span id="contact-service-error" class="form-error"></span>
             </div>
-          </div>
+
+            <div class="form-field">
+              <label for="contact-message">Website URL or Project Details <span aria-hidden="true">*</span></label>
+              <span id="contact-message-hint" class="form-hint">Include your homepage link if requesting a free QC check.</span>
+              <textarea id="contact-message" name="message" data-label="message" class="form-control" minlength="10" required aria-describedby="contact-message-hint contact-message-error"></textarea>
+              <span id="contact-message-error" class="form-error"></span>
+            </div>
+
+            <div id="form-status" role="status" aria-live="polite" hidden></div>
+
+            <div class="btn-group">
+              <button type="submit" class="btn btn--primary">Send via Email &rarr;</button>
+              <button type="button" id="send-whatsapp-btn" class="btn btn--outline">Send via WhatsApp</button>
+            </div>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- CASE STUDY QUICK-VIEW MODAL (<dialog>) -->
+  <dialog id="case-study-modal" class="case-modal" aria-labelledby="modal-title">
+    <div class="case-modal__inner">
+      <div class="case-modal__head">
+        <div>
+          <p id="modal-sector" class="eyebrow" style="margin-bottom: 0.35rem; color: var(--color-accent);"></p>
+          <h2 id="modal-title" class="h3"></h2>
+        </div>
+        <button type="button" id="modal-close-btn" class="icon-btn" aria-label="Close case study">
+          <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <p id="modal-summary" class="muted" style="margin: 0;"></p>
+
+      <div>
+        <h3 style="font-size: 0.95rem; margin-bottom: 0.5rem;">My Contribution &amp; Context</h3>
+        <ul id="modal-contributions" style="margin: 0; padding-inline-start: 1.2rem; display: grid; gap: 0.4rem; color: var(--color-ink-muted);"></ul>
+      </div>
+
+      <div>
+        <h3 style="font-size: 0.95rem; margin-bottom: 0.5rem;">Tools &amp; Focus</h3>
+        <ul id="modal-tools" class="chip-list"></ul>
+      </div>
+
+      <div class="btn-group" style="justify-content: flex-end; padding-top: 0.75rem; border-top: 1px solid var(--color-border);">
+        <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Visit Live Website &#8599;</a>
+      </div>
+    </div>
+  </dialog>
+
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div style="display: grid; gap: 0.85rem; align-content: start;">
-          <a href="index.html" class="brand" style="color: #FFFFFF;">
-            <span class="brand__mark" style="background: #FFFFFF; color: #111214;" aria-hidden="true">AK</span>
+        <div style="display: grid; gap: 0.8rem; align-content: start;">
+          <a href="#home" class="brand" style="color: #FFFFFF;">
+            <span class="brand__mark" style="background: #FFFFFF; color: #0F1115;" aria-hidden="true">AK</span>
             <span>ABDULKAIS</span>
           </a>
-          <p style="margin: 0; color: var(--color-contrast-muted); font-size: 0.9rem; max-inline-size: 34ch;">
-            Web Designer &amp; Digital Marketing Specialist in Kumbala, Kasaragod, Kerala, India.
+          <p style="margin: 0; color: var(--color-contrast-muted); max-inline-size: 38ch;">
+            Web Designer, Digital Marketing Specialist &amp; Video / AI Creator in Kumbala, Kasaragod, Kerala.
           </p>
         </div>
 
         <div>
-          <h2 class="footer-col__title">Navigation</h2>
+          <h2 class="footer-col__title">Sections</h2>
           <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about/index.html">About</a></li>
-            <li><a href="projects/index.html">Projects</a></li>
-            <li><a href="services/index.html">Services</a></li>
-            <li><a href="contact/index.html">Contact</a></li>
+            <li><a href="#work">Selected Work (19)</a></li>
+            <li><a href="#video-editing">Video Editing (4)</a></li>
+            <li><a href="#videos">AI Video Reels (6)</a></li>
+            <li><a href="#posters">Posters (6)</a></li>
+            <li><a href="#about">About &amp; Education</a></li>
+            <li><a href="#services">Services &amp; FAQ</a></li>
+            <li><a href="#contact">Contact &amp; Free QC</a></li>
           </ul>
         </div>
 
         <div>
-          <h2 class="footer-col__title">Case Studies</h2>
-          <ul class="footer-links">
-            <li><a href="projects/pa-graphics/index.html">PA Graphics</a></li>
-            <li><a href="projects/al-furqan-educational-trust/index.html">Al-Furqan Trust</a></li>
-            <li><a href="projects/zaatar-restaurant/index.html">Zaatar Restaurant</a></li>
-            <li><a href="projects/my12-creations/index.html">MY12 Creations</a></li>
-            <li><a href="projects/bnn-chartered-accountants/index.html">BNN Accountants</a></li>
-            <li><a href="projects/meera-animation/index.html">Meera Animation</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h2 class="footer-col__title">Direct Contact</h2>
+          <h2 class="footer-col__title">Connect</h2>
           <ul class="footer-links">
             <li><a href="mailto:abdullkais.a@gmail.com">abdullkais.a@gmail.com</a></li>
             <li><a href="https://wa.me/919567519543" target="_blank" rel="noopener noreferrer">WhatsApp: +91 95675 19543</a></li>
             <li><a href="https://www.linkedin.com/in/abdul-kais-a43859371/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-            <li><span style="color: var(--color-contrast-muted); font-size: 0.9rem;">Kumbala, Kasaragod, Kerala</span></li>
           </ul>
         </div>
       </div>
@@ -982,7 +1853,7 @@
 
       <div class="footer-bottom">
         <span>&copy; 2026 Abdul Kais. All rights reserved.</span>
-        <span>Built for clarity, speed, and SEO.</span>
+        <span>Built cleanly for speed, accessibility &amp; SEO.</span>
       </div>
     </div>
   </footer>

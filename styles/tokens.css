@@ -1,161 +1,65 @@
 /* ==========================================================================
-   ABDULKAIS Design System — Tokens & Color Scheme
-   Editorial minimal aesthetic with selective #3A67FF brand accent.
-   Supports automatic OS light/dark + manual FOUC-free meta override.
+   ABDULKAIS Design System — White Editorial Tokens
+   Crisp #FFFFFF default canvas, #F7F7F4 gallery stone, #0F1115 carbon ink,
+   and selective #3A67FF electric cobalt accent.
    ========================================================================== */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
-  /* Raw Palette Tokens */
-  --palette-blue-light: #3A67FF;
-  --palette-blue-hover-light: #2651E0;
-  --palette-blue-dark: #6B8FFF;
-  --palette-blue-hover-dark: #88A6FF;
-
-  --palette-bg-light: #FFFFFF;
-  --palette-surface-light: #F6F6F2;
-  --palette-surface-alt-light: #EFEFE9;
-  --palette-ink-light: #111214;
-  --palette-ink-muted-light: #4D515B;
-  --palette-border-light: #E4E4DD;
-  --palette-border-strong-light: #71757E;
-
-  --palette-bg-dark: #0D0F13;
-  --palette-surface-dark: #151821;
-  --palette-surface-alt-dark: #1C202B;
-  --palette-ink-dark: #F4F5F7;
-  --palette-ink-muted-dark: #A8AEBA;
-  --palette-border-dark: #262B38;
-  --palette-border-strong-dark: #7E8594;
-
-  /* Semantic Defaults (Light Mode baseline for older engines) */
-  --color-accent: var(--palette-blue-light);
-  --color-accent-hover: var(--palette-blue-hover-light);
+  /* Brand & Accent */
+  --color-accent: #3A67FF;
+  --color-accent-hover: #2550E0;
   --color-accent-ink: #FFFFFF;
   --color-accent-tint: rgba(58, 103, 255, 0.08);
-  --color-accent-border: rgba(58, 103, 255, 0.25);
+  --color-accent-border: rgba(58, 103, 255, 0.24);
 
-  --color-bg: var(--palette-bg-light);
-  --color-surface: var(--palette-surface-light);
+  /* Surfaces & Typography */
+  --color-bg: #FFFFFF;
+  --color-surface: #F7F7F4;
   --color-surface-elevated: #FFFFFF;
-  --color-surface-alt: var(--palette-surface-alt-light);
-  --color-ink: var(--palette-ink-light);
-  --color-ink-muted: var(--palette-ink-muted-light);
-  --color-border: var(--palette-border-light);
-  --color-border-strong: var(--palette-border-strong-light);
+  --color-surface-alt: #EFEFEA;
+  --color-ink: #0F1115;
+  --color-ink-muted: #525763;
+  --color-border: #E5E5DF;
+  --color-border-strong: #6E7380;
 
-  --color-contrast-bg: #111214;
-  --color-contrast-surface: #1A1C21;
+  /* High-Contrast Editorial Band & Footer */
+  --color-contrast-bg: #0F1115;
+  --color-contrast-surface: #181B22;
   --color-contrast-ink: #FFFFFF;
-  --color-contrast-muted: #B4B8C2;
+  --color-contrast-muted: #A9AFBC;
   --color-contrast-border: rgba(255, 255, 255, 0.14);
 
+  /* Feedback States */
   --color-success: #0F7B4D;
-  --color-success-bg: rgba(15, 123, 77, 0.1);
+  --color-success-bg: rgba(15, 123, 77, 0.09);
   --color-error: #C62828;
   --color-error-bg: rgba(198, 40, 40, 0.08);
-
-  --color-scrollbar-track: #EFEFE9;
-  --color-scrollbar-thumb: #6F737C;
 
   /* Typography */
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
 
-  /* Layout & Spacing */
-  --container-max: 1220px;
-  --container-narrow: 860px;
-  --gutter: clamp(1rem, 3vw, 2.25rem);
-  --section-pad: clamp(3.75rem, 7vw, 6.25rem);
+  /* Layout */
+  --container-max: 1240px;
+  --container-narrow: 900px;
+  --gutter: clamp(1.25rem, 3.5vw, 2.75rem);
+  --section-pad: clamp(4.75rem, 8.5vw, 7.5rem);
 
-  /* Radii (Fieldline-inspired restrained geometry) */
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
   --radius-pill: 9999px;
 
-  /* Shadows & Elevation */
-  --shadow-sm: 0 1px 2px rgba(17, 18, 20, 0.04);
-  --shadow-md: 0 10px 30px -12px rgba(17, 18, 20, 0.08), 0 2px 8px -2px rgba(17, 18, 20, 0.04);
-  --shadow-nav: 0 8px 28px -10px rgba(17, 18, 20, 0.1);
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(15, 17, 21, 0.04);
+  --shadow-card: 0 12px 30px -16px rgba(15, 17, 21, 0.1), 0 2px 6px -2px rgba(15, 17, 21, 0.04);
+  --shadow-nav: 0 10px 30px -12px rgba(15, 17, 21, 0.12);
 
   /* Motion */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --dur-fast: 180ms;
   --dur-base: 280ms;
-}
-
-/* Fallback for browsers supporting prefers-color-scheme without light-dark() */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-accent: var(--palette-blue-dark);
-    --color-accent-hover: var(--palette-blue-hover-dark);
-    --color-accent-ink: #0B0D12;
-    --color-accent-tint: rgba(107, 143, 255, 0.14);
-    --color-accent-border: rgba(107, 143, 255, 0.32);
-
-    --color-bg: var(--palette-bg-dark);
-    --color-surface: var(--palette-surface-dark);
-    --color-surface-elevated: #171B24;
-    --color-surface-alt: var(--palette-surface-alt-dark);
-    --color-ink: var(--palette-ink-dark);
-    --color-ink-muted: var(--palette-ink-muted-dark);
-    --color-border: var(--palette-border-dark);
-    --color-border-strong: var(--palette-border-strong-dark);
-
-    --color-success: #34D399;
-    --color-success-bg: rgba(52, 211, 153, 0.12);
-    --color-error: #F87171;
-    --color-error-bg: rgba(248, 113, 113, 0.12);
-
-    --color-scrollbar-track: #181B24;
-    --color-scrollbar-thumb: #7E8594;
-  }
-}
-
-/* Modern light-dark() driven by meta[name="color-scheme"] & :root color-scheme */
-@supports (color: light-dark(white, black)) {
-  :root {
-    --color-accent: light-dark(var(--palette-blue-light), var(--palette-blue-dark));
-    --color-accent-hover: light-dark(var(--palette-blue-hover-light), var(--palette-blue-hover-dark));
-    --color-accent-ink: light-dark(#FFFFFF, #0A0D14);
-    --color-accent-tint: light-dark(rgba(58, 103, 255, 0.08), rgba(107, 143, 255, 0.14));
-    --color-accent-border: light-dark(rgba(58, 103, 255, 0.25), rgba(107, 143, 255, 0.32));
-
-    --color-bg: light-dark(var(--palette-bg-light), var(--palette-bg-dark));
-    --color-surface: light-dark(var(--palette-surface-light), var(--palette-surface-dark));
-    --color-surface-elevated: light-dark(#FFFFFF, #171B24);
-    --color-surface-alt: light-dark(var(--palette-surface-alt-light), var(--palette-surface-alt-dark));
-    --color-ink: light-dark(var(--palette-ink-light), var(--palette-ink-dark));
-    --color-ink-muted: light-dark(var(--palette-ink-muted-light), var(--palette-ink-muted-dark));
-    --color-border: light-dark(var(--palette-border-light), var(--palette-border-dark));
-    --color-border-strong: light-dark(var(--palette-border-strong-light), var(--palette-border-strong-dark));
-
-    --color-success: light-dark(#0F7B4D, #34D399);
-    --color-success-bg: light-dark(rgba(15, 123, 77, 0.1), rgba(52, 211, 153, 0.12));
-    --color-error: light-dark(#C62828, #F87171);
-    --color-error-bg: light-dark(rgba(198, 40, 40, 0.08), rgba(248, 113, 113, 0.12));
-
-    --color-scrollbar-track: light-dark(#EFEFE9, #181B24);
-    --color-scrollbar-thumb: light-dark(#6F737C, #7E8594);
-
-    --shadow-md: light-dark(
-      0 12px 32px -14px rgba(17, 18, 20, 0.1),
-      0 14px 34px -14px rgba(0, 0, 0, 0.55)
-    );
-    --shadow-nav: light-dark(
-      0 8px 28px -10px rgba(17, 18, 20, 0.1),
-      0 10px 30px -10px rgba(0, 0, 0, 0.6)
-    );
-  }
-}
-
-/* Reflect meta[name="color-scheme"] override onto :root */
-:root:has(> head > meta[name="color-scheme"][content="dark"]) {
-  color-scheme: dark;
-}
-
-:root:has(> head > meta[name="color-scheme"][content="light"]) {
-  color-scheme: light;
 }
