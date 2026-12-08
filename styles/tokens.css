@@ -44,8 +44,8 @@
   /* Layout */
   --container-max: 1240px;
   --container-narrow: 900px;
-  --gutter: clamp(1.25rem, 3.5vw, 2.75rem);
-  --section-pad: clamp(4.75rem, 8.5vw, 7.5rem);
+  --gutter: clamp(1rem, 3.5vw, 2.75rem);
+  --section-pad: clamp(3.25rem, 7.5vw, 7.25rem);
 
   /* Radii */
   --radius-sm: 10px;

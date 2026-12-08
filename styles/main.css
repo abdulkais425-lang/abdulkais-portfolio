@@ -212,7 +212,9 @@ h3,
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
+  max-inline-size: 100%;
   transition:
     background-color var(--dur-fast) var(--ease-out),
     border-color var(--dur-fast) var(--ease-out),
@@ -279,7 +281,9 @@ h3,
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--color-ink-muted);
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
+  max-inline-size: 100%;
 }
 
 .tag-badge--accent {
@@ -573,14 +577,30 @@ h3,
 
 .hero__grid {
   display: grid;
-  gap: clamp(2rem, 4.5vw, 4rem);
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.75rem, 4.5vw, 4rem);
   align-items: center;
 }
 
 @media (min-width: 940px) {
   .hero__grid {
-    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
   }
+}
+
+.hero__grid > *,
+.split-2 > *,
+.contact-grid > *,
+.work-grid > *,
+.videos-grid > *,
+.videos-grid--4 > *,
+.posters-grid > *,
+.cards-grid-2 > *,
+.cards-grid-3 > *,
+.cards-grid-4 > *,
+.timeline-card > *,
+.footer-grid > * {
+  min-inline-size: 0;
 }
 
 .hero__copy {
@@ -591,8 +611,8 @@ h3,
 
 .hero__stats {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem 1.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.25rem;
   padding-block-start: 1.6rem;
   margin-block-start: 0.4rem;
   border-block-start: 1px solid var(--color-border);
@@ -600,7 +620,7 @@ h3,
 
 @media (min-width: 600px) {
   .hero__stats {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -1682,5 +1702,219 @@ textarea.form-control {
       transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
       box-shadow var(--dur-base) var(--ease-out),
       border-color var(--dur-base) var(--ease-out);
+  }
+}
+
+/* ==========================================================================
+   Strict Mobile Optimization & Typography Scaling (Phones <= 639px)
+   ========================================================================== */
+
+@media (max-width: 639px) {
+  body,
+  p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .lead {
+    font-size: 15px;
+    line-height: 1.58;
+  }
+
+  h1,
+  .h1 {
+    font-size: clamp(1.75rem, 7.6vw, 2.15rem);
+    line-height: 1.08;
+    letter-spacing: -0.028em;
+  }
+
+  h2,
+  .h2 {
+    font-size: clamp(1.38rem, 6vw, 1.7rem);
+    line-height: 1.16;
+  }
+
+  h3,
+  .h3 {
+    font-size: 1.05rem;
+    line-height: 1.25;
+  }
+
+  .eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.06em;
+    margin-block-end: 0.6rem;
+  }
+
+  .eyebrow--pill {
+    padding: 0.34rem 0.72rem;
+    max-inline-size: 100%;
+    white-space: normal;
+    line-height: 1.4;
+  }
+
+  .nav-pill {
+    padding: 0.34rem 0.42rem 0.34rem 0.8rem;
+  }
+
+  .brand {
+    font-size: 0.84rem;
+    gap: 0.5rem;
+  }
+
+  .brand__mark {
+    inline-size: 28px;
+    block-size: 28px;
+    font-size: 0.7rem;
+  }
+
+  .hero {
+    padding-block: 1.6rem 2.1rem;
+  }
+
+  .hero__copy {
+    gap: 1rem;
+  }
+
+  .hero__stats {
+    gap: 0.85rem 1rem;
+    padding-block-start: 1.1rem;
+  }
+
+  .stat-item__value {
+    font-size: 1.18rem;
+  }
+
+  .stat-item__label {
+    font-size: 0.72rem;
+  }
+
+  .hero-stage {
+    padding: 1rem;
+    border-radius: 20px;
+    gap: 0.65rem;
+  }
+
+  .hero-stage__head {
+    font-size: 0.66rem;
+    padding-block-end: 0.55rem;
+  }
+
+  .stage-tile {
+    padding: 0.72rem 0.85rem;
+    border-radius: 12px;
+  }
+
+  .stage-tile__title {
+    font-size: 0.84rem;
+  }
+
+  .stage-tile__sub {
+    font-size: 0.72rem;
+  }
+
+  .btn {
+    min-block-size: 40px;
+    padding: 0.52rem 1rem;
+    font-size: 0.84rem;
+  }
+
+  .btn-group {
+    gap: 0.55rem;
+  }
+
+  .filter-bar {
+    gap: 0.4rem;
+  }
+
+  .filter-btn {
+    min-block-size: 34px;
+    padding: 0.32rem 0.72rem;
+    font-size: 0.75rem;
+  }
+
+  .work-grid,
+  .videos-grid,
+  .videos-grid--4,
+  .posters-grid,
+  .cards-grid-2,
+  .cards-grid-3,
+  .cards-grid-4 {
+    gap: 1.1rem;
+  }
+
+  .work-card__body,
+  .video-card__body,
+  .poster-card__body,
+  .editorial-card,
+  .timeline-card {
+    padding: 1rem 1.05rem;
+  }
+
+  .work-card__desc,
+  .video-card__body p,
+  .poster-card__body p,
+  .editorial-card p,
+  .timeline-card p,
+  .timeline-card ul,
+  .faq-item__body {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .visit-pill {
+    min-block-size: 40px;
+    padding: 0.5rem 1rem;
+    font-size: 0.8125rem;
+  }
+
+  .qc-banner,
+  .section-cta {
+    padding: 1rem 1.1rem;
+    border-radius: 20px;
+    gap: 0.85rem;
+    margin-block-start: 1.65rem;
+  }
+
+  .qc-banner p,
+  .section-cta p {
+    font-size: 13.5px;
+    line-height: 1.48;
+  }
+
+  .faq-item summary {
+    padding: 0.9rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .contact-form {
+    padding: 1.15rem;
+    gap: 0.9rem;
+  }
+
+  .form-field label {
+    font-size: 0.82rem;
+  }
+
+  .site-footer {
+    padding-block: 2.5rem 1.5rem;
+  }
+
+  .footer-links a {
+    font-size: 0.82rem;
+  }
+
+  .footer-wordmark {
+    font-size: clamp(2.1rem, 13vw, 3.6rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .btn-group {
+    inline-size: 100%;
+  }
+
+  .btn-group .btn {
+    inline-size: 100%;
   }
 }
