@@ -37,7 +37,66 @@
     });
   }
 
-  // 2. Single-Page Work Category Filter & Load More Projects (First 6 -> All 19)
+  // 1b. Navbar Scroll-Spy Rounded Pill Indicator
+  const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+  if (navLinks.length) {
+    const spyTargets = [
+      { id: 'home', linkHref: null },
+      { id: 'work', linkHref: '#work' },
+      { id: 'video-editing', linkHref: '#video-editing' },
+      { id: 'videos', linkHref: '#videos' },
+      { id: 'posters', linkHref: '#posters' },
+      { id: 'about', linkHref: '#about' },
+      { id: 'skills', linkHref: '#about' },
+      { id: 'services', linkHref: '#services' },
+      { id: 'contact', linkHref: '#contact' }
+    ]
+      .map((item) => ({ ...item, el: document.getElementById(item.id) }))
+      .filter((item) => item.el);
+
+    const setActiveNav = (href) => {
+      navLinks.forEach((a) => {
+        a.classList.toggle('is-active', Boolean(href) && a.getAttribute('href') === href);
+      });
+    };
+
+    let ticking = false;
+    const updateScrollSpy = () => {
+      ticking = false;
+      const scrollBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+      if (scrollBottom) {
+        setActiveNav('#contact');
+        return;
+      }
+
+      const offset = 150;
+      let activeHref = null;
+      for (const item of spyTargets) {
+        if (item.el.getBoundingClientRect().top <= offset) {
+          activeHref = item.linkHref;
+        }
+      }
+      setActiveNav(activeHref);
+    };
+
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateScrollSpy);
+        }
+      },
+      { passive: true }
+    );
+
+    navLinks.forEach((a) => {
+      a.addEventListener('click', () => setActiveNav(a.getAttribute('href')));
+    });
+    updateScrollSpy();
+  }
+
+  // 2. Single-Page Work Category Filter & Load More Projects (First 6 -> All 15)
   const filterBtns = Array.from(document.querySelectorAll('[data-filter-btn]'));
   const workCards = Array.from(document.querySelectorAll('[data-work-cats]'));
   const extraWorkCards = Array.from(document.querySelectorAll('[data-extra-work]'));
