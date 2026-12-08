@@ -2,9 +2,7 @@ services:
   - type: web
     name: abdulkais-portfolio
     runtime: static
-    buildCommand: ""
     staticPublishPath: .
-    pullRequestPreviewsEnabled: true
     headers:
       - path: /*
         name: X-Content-Type-Options
@@ -24,8 +22,3 @@ services:
       - path: /js/*
         name: Cache-Control
         value: public, max-age=86400
-    routes:
-      - type: rewrite
-        source: /*
-        destination: /404.html
-        status: 404
