@@ -10,8 +10,13 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 90px;
   accent-color: var(--color-accent);
   -webkit-text-size-adjust: 100%;
+}
+
+html.is-smooth-gliding {
+  scroll-behavior: auto;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1710,6 +1715,10 @@ textarea.form-control {
    ========================================================================== */
 
 @media (max-width: 639px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+
   body,
   p {
     font-size: 14px;

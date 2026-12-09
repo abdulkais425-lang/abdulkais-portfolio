@@ -8,6 +8,141 @@
    ========================================================================== */
 
 (() => {
+  // 0. Silky Smooth Scrolling (Desktop Wheel Damping + Eased Anchor Gliding)
+  const allowSmoothMotion = window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
+  if (allowSmoothMotion) {
+    let glideRaf = 0;
+    let isAnchorGliding = false;
+    let wheelTargetY = window.scrollY;
+    let wheelCurrentY = window.scrollY;
+    let wheelLastTime = 0;
+
+    const maxScrollY = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+
+    const stopGlide = () => {
+      if (glideRaf) {
+        window.cancelAnimationFrame(glideRaf);
+        glideRaf = 0;
+      }
+      isAnchorGliding = false;
+      document.documentElement.classList.remove('is-smooth-gliding');
+    };
+
+    const smoothScrollTo = (targetY, duration = 720) => {
+      stopGlide();
+      const startY = window.scrollY;
+      const destY = Math.max(0, Math.min(maxScrollY(), targetY));
+      const delta = destY - startY;
+      if (Math.abs(delta) < 1) return;
+
+      isAnchorGliding = true;
+      document.documentElement.classList.add('is-smooth-gliding');
+      const startTime = performance.now();
+
+      const step = (now) => {
+        const progress = Math.min(1, (now - startTime) / duration);
+        const eased = 1 - Math.pow(1 - progress, 4);
+        window.scrollTo(0, startY + delta * eased);
+        if (progress < 1) {
+          glideRaf = window.requestAnimationFrame(step);
+        } else {
+          wheelTargetY = destY;
+          wheelCurrentY = destY;
+          stopGlide();
+        }
+      };
+
+      glideRaf = window.requestAnimationFrame(step);
+    };
+
+    // Smooth anchor navigation with sticky-header clearance
+    document.addEventListener('click', (e) => {
+      const anchor = e.target.closest('a[href^="#"]');
+      if (!anchor) return;
+      const href = anchor.getAttribute('href');
+      if (!href || href === '#') return;
+      const targetEl = document.querySelector(href);
+      if (!targetEl) return;
+
+      e.preventDefault();
+      if (menuDialog && menuDialog.open && typeof menuDialog.close === 'function') {
+        menuDialog.close();
+      }
+      const headerEl = document.querySelector('.site-header');
+      const headerOffset = headerEl ? headerEl.getBoundingClientRect().height + 16 : 86;
+      const targetTop = href === '#home' ? 0 : targetEl.getBoundingClientRect().top + window.scrollY - headerOffset;
+      const dist = Math.abs(targetTop - window.scrollY);
+      const duration = Math.min(900, Math.max(460, dist * 0.28));
+      smoothScrollTo(targetTop, duration);
+      try {
+        history.replaceState(null, '', href);
+      } catch {
+        // Safe under file://
+      }
+    });
+
+    // Smooth desktop mouse-wheel interpolation (never alters touch or zoom)
+    const runWheelGlide = (now) => {
+      const dt = Math.min(48, Math.max(4, now - (wheelLastTime || now)));
+      wheelLastTime = now;
+      const factor = 1 - Math.pow(0.84, dt / 16.67);
+      wheelCurrentY += (wheelTargetY - wheelCurrentY) * factor;
+
+      if (Math.abs(wheelTargetY - wheelCurrentY) < 0.6) {
+        window.scrollTo(0, wheelTargetY);
+        wheelCurrentY = wheelTargetY;
+        stopGlide();
+        return;
+      }
+
+      window.scrollTo(0, wheelCurrentY);
+      glideRaf = window.requestAnimationFrame(runWheelGlide);
+    };
+
+    window.addEventListener(
+      'wheel',
+      (e) => {
+        if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+        if (Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+        if (e.target.closest('dialog[open], textarea, select, [data-native-scroll]')) return;
+
+        // Smooth mouse-wheel steps smoothly while preserving native trackpad speed
+        e.preventDefault();
+        if (isAnchorGliding) stopGlide();
+        if (!glideRaf) {
+          wheelCurrentY = window.scrollY;
+          wheelTargetY = window.scrollY;
+          wheelLastTime = performance.now();
+          document.documentElement.classList.add('is-smooth-gliding');
+        }
+        const unit = e.deltaMode === 1 ? 36 : e.deltaMode === 2 ? window.innerHeight * 0.85 : 1;
+        wheelTargetY = Math.max(0, Math.min(maxScrollY(), wheelTargetY + e.deltaY * unit));
+        if (!glideRaf) {
+          glideRaf = window.requestAnimationFrame(runWheelGlide);
+        }
+      },
+      { passive: false }
+    );
+
+    // Cancel glide cleanly if user scrolls via scrollbar thumb or keyboard
+    window.addEventListener(
+      'keydown',
+      (e) => {
+        if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(e.key)) {
+          stopGlide();
+        }
+      },
+      { passive: true }
+    );
+    window.addEventListener(
+      'pointerdown',
+      (e) => {
+        if (e.target === document.documentElement) stopGlide();
+      },
+      { passive: true }
+    );
+  }
+
   // 1. Mobile Navigation Drawer
   const menuDialog = document.getElementById('mobile-nav-dialog');
   const openMenuBtn = document.querySelector('[data-open-menu]');
