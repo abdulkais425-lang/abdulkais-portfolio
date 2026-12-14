@@ -271,7 +271,7 @@
 
     if (filterStatus) {
       if (activeWorkFilter === 'all' && !workExpanded) {
-        filterStatus.textContent = `Showing ${visible} of ${workCards.length} projects (click Load More below to view all).`;
+        filterStatus.textContent = `Showing ${visible} of ${workCards.length} projects.`;
       } else {
         const activeBtn = filterBtns.find((b) => (b.dataset.filterBtn || 'all') === activeWorkFilter);
         const label = activeBtn ? activeBtn.textContent.trim() : 'All Work';
@@ -543,4 +543,51 @@
       });
     }
   }
+})();
+
+
+/* ==== Motion layer: scroll progress, count-up, header and timeline reveals ==== */
+(function () {
+  'use strict';
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js-anim');
+
+  var bar = document.createElement('div');
+  bar.className = 'scroll-progress';
+  bar.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(bar);
+  var ticking = false;
+  function paint() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(window.scrollY / max, 1) : 0) + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }, { passive: true });
+  paint();
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    });
+  }, { threshold: 0.2 });
+  document.querySelectorAll('.section-header__copy, .timeline').forEach(function (el) { io.observe(el); });
+
+  var counters = document.querySelectorAll('.stat-item__value');
+  var cio = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      cio.unobserve(e.target);
+      var el = e.target, m = el.textContent.match(/^(\d+)(.*)$/);
+      if (!m) return;
+      var end = parseInt(m[1], 10), tail = m[2], t0 = performance.now(), dur = 1100;
+      (function step(t) {
+        var p = Math.min((t - t0) / dur, 1), eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(end * eased) + tail;
+        if (p < 1) requestAnimationFrame(step);
+      })(t0);
+    });
+  }, { threshold: 0.6 });
+  counters.forEach(function (c) { cio.observe(c); });
 })();

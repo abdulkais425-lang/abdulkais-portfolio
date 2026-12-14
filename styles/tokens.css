@@ -16,20 +16,20 @@
 
   /* Surfaces & Typography */
   --color-bg: #FFFFFF;
-  --color-surface: #F7F7F4;
+  --color-surface: #F8F9FC;
   --color-surface-elevated: #FFFFFF;
-  --color-surface-alt: #EFEFEA;
-  --color-ink: #0F1115;
-  --color-ink-muted: #525763;
-  --color-border: #E5E5DF;
+  --color-surface-alt: #F3F5FA;
+  --color-ink: #0F172A;
+  --color-ink-muted: #475569;
+  --color-border: #E2E8F0;
   --color-border-strong: #6E7380;
 
   /* High-Contrast Editorial Band & Footer */
-  --color-contrast-bg: #0F1115;
-  --color-contrast-surface: #181B22;
-  --color-contrast-ink: #FFFFFF;
-  --color-contrast-muted: #A9AFBC;
-  --color-contrast-border: rgba(255, 255, 255, 0.14);
+  --color-contrast-bg: #F3F5FA;
+  --color-contrast-surface: #FFFFFF;
+  --color-contrast-ink: #0F172A;
+  --color-contrast-muted: #475569;
+  --color-contrast-border: rgba(15, 23, 42, 0.1);
 
   /* Feedback States */
   --color-success: #0F7B4D;
@@ -45,18 +45,29 @@
   --container-max: 1240px;
   --container-narrow: 900px;
   --gutter: clamp(1rem, 3.5vw, 2.75rem);
-  --section-pad: clamp(3.25rem, 7.5vw, 7.25rem);
+  --section-pad: clamp(3rem, 6vw, 5.5rem);
 
   /* Radii */
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 22px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
   --radius-pill: 9999px;
 
   /* Elevation */
   --shadow-sm: 0 1px 2px rgba(15, 17, 21, 0.04);
   --shadow-card: 0 12px 30px -16px rgba(15, 17, 21, 0.1), 0 2px 6px -2px rgba(15, 17, 21, 0.04);
   --shadow-nav: 0 10px 30px -12px rgba(15, 17, 21, 0.12);
+
+  /* Responsive type scale (dmirsha-style) */
+  --fs-eyebrow: clamp(10px, 1vw, 12px);
+  --fs-display: clamp(36px, 5.2vw, 66px);
+  --fs-role: clamp(18px, 2vw, 24px);
+  --fs-h2: clamp(28px, 3.9vw, 46px);
+  --fs-body: 16px;
+  --fs-card: 14px;
+  --radius-btn: 8px;
+  --radius-nav: 14px;
+  --radius-tag: 6px;
 
   /* Motion */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
