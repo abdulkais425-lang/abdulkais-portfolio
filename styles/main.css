@@ -1942,8 +1942,12 @@ p { font-size: var(--fs-body); line-height: 1.75; }
 
 .eyebrow { font-size: var(--fs-eyebrow); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--color-accent); }
 .eyebrow--pill { border-radius: var(--radius-tag); }
-.hero h1 { font-size: var(--fs-display); letter-spacing: -0.04em; line-height: 1.05; }
-@media (max-width: 639px) { .hero h1 { font-size: clamp(34px, 10vw, 42px); } }
+.hero__display { font-size: var(--fs-display); font-weight: 800; letter-spacing: -0.04em; line-height: 1.05; color: var(--color-ink); margin: 0; }
+.hero h1, .hero__role { font-size: var(--fs-role); font-weight: 600; letter-spacing: -0.015em; line-height: 1.35; color: var(--color-ink); margin: -0.45rem 0 0; }
+@media (max-width: 639px) {
+  .hero__display { font-size: clamp(34px, 10vw, 42px); }
+  .hero h1, .hero__role { font-size: clamp(17px, 4.6vw, 20px); margin-top: -0.25rem; }
+}
 h2, .h2 { font-size: var(--fs-h2); letter-spacing: -0.035em; line-height: 1.1; }
 @media (max-width: 639px) { h2, .h2 { font-size: clamp(26px, 7.5vw, 32px); } }
 .accent { color: var(--color-accent); font-style: normal; }
