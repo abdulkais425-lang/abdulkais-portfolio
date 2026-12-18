@@ -61,10 +61,11 @@
   /* Responsive type scale (dmirsha-style) */
   --fs-eyebrow: clamp(10px, 1vw, 12px);
   --fs-display: clamp(36px, 5.2vw, 66px);
-  --fs-role: clamp(18px, 2vw, 24px);
+  --fs-role: 18px;
   --fs-h2: clamp(28px, 3.9vw, 46px);
   --fs-body: 16px;
   --fs-card: 14px;
+  --space-el: 10px;
   --radius-btn: 8px;
   --radius-nav: 14px;
   --radius-tag: 6px;

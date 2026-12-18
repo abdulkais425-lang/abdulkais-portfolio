@@ -184,6 +184,8 @@
       { id: 'about', linkHref: '#about' },
       { id: 'skills', linkHref: '#about' },
       { id: 'services', linkHref: '#services' },
+      { id: 'faq', linkHref: '#services' },
+      { id: 'blog', linkHref: '#blog' },
       { id: 'contact', linkHref: '#contact' }
     ]
       .map((item) => ({ ...item, el: document.getElementById(item.id) }))
