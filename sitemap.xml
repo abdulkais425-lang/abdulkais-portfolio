@@ -1,33 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://abdulkais.com/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://abdulkais.com/assets/images/hero-studio-bg.jpg</image:loc>
+      <image:title>Abdul Kais — Freelance Digital Marketer &amp; Web Designer in Kasaragod, Kerala</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://abdulkais.com/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abdulkais.com/blog/homepage-mistakes-costing-whatsapp-enquiries</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://abdulkais.com/assets/images/blog-homepage-qc.jpg</image:loc>
+      <image:title>Why Your Website Isn&#x27;t Bringing WhatsApp Enquiries: 5 Homepage Mistakes I Fix Most</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://abdulkais.com/blog/short-form-reels-ai-video-local-brands</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://abdulkais.com/assets/images/blog-reels-ai-video.jpg</image:loc>
+      <image:title>How Local Brands Can Use Short-Form Reels &amp; AI Video Without a Big Production Shoot</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://abdulkais.com/blog/freelance-digital-marketer-kasaragod</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://abdulkais.com/assets/images/blog-digital-marketer.jpg</image:loc>
+      <image:title>Freelance Digital Marketer in Kasaragod: What Actually Brings Local Enquiries</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://abdulkais.com/blog/starting-a-new-brand-first-steps</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://abdulkais.com/assets/images/blog-brand-start.jpg</image:loc>
+      <image:title>Are You Starting a New Brand? Here Is What You Should Do First</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://abdulkais.com/blog/website-design-cost-kasaragod</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://abdulkais.com/assets/images/blog-shopify-cost.jpg</image:loc>
+      <image:title>Website Design Cost in Kasaragod and Kerala (2026): What a Small Business Should Pay</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://abdulkais.com/blog/choose-web-designer-kasaragod</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://abdulkais.com/assets/images/blog-choose-designer.jpg</image:loc>
+      <image:title>How to Choose a Web Designer in Kasaragod: 8 Questions to Ask Before You Hire</image:title>
+    </image:image>
   </url>
 </urlset>
