@@ -353,11 +353,11 @@
       },
       {
         tag: 'PA GRAPHICS',
-        title: 'Operational Manager',
-        sub: 'TASK FLOW & CLIENT DELIVERY',
+        title: '1-Year Web Developer',
+        sub: 'WORDPRESS, SHOPIFY & SEO BUILDS',
         href: '#about',
         img: 'assets/images/hero-spotlight-ops.jpg',
-        alt: 'Team coordinating website tasks and client projects'
+        alt: 'Web developer workspace building WordPress and SEO client sites'
       },
       {
         tag: 'SHOPIFY BUILD',
@@ -740,7 +740,7 @@
               mask.className = 'aeline-word-mask';
               const word = document.createElement('span');
               word.className = 'aeline-word';
-              word.style.setProperty('--w-delay', `${baseDelay + idx * 45}ms`);
+              word.style.setProperty('--w-delay', `${baseDelay + idx * 28}ms`);
               word.textContent = tok;
               mask.appendChild(word);
               frag.appendChild(mask);
@@ -753,13 +753,13 @@
         }
       };
       walk(el);
-      return baseDelay + idx * 45;
+      return baseDelay + idx * 28;
     };
 
     const heroDisplay = document.querySelector('.hero--acadify .hero__display');
     const heroRole = document.querySelector('.hero--acadify .hero__role');
-    const afterDisplay = splitWordsInto(heroDisplay, 80);
-    splitWordsInto(heroRole, Math.min(afterDisplay, 320));
+    const afterDisplay = splitWordsInto(heroDisplay, 40);
+    splitWordsInto(heroRole, Math.min(afterDisplay, 180));
 
     // 5b. Center-outward navbar entrance on desktop (>= 980px)
     const navItems = [];
@@ -798,7 +798,7 @@
     ].filter(Boolean);
     heroSlideItems.forEach((el, idx) => {
       el.classList.add('aeline-hero-item');
-      el.style.setProperty('--h-delay', `${140 + idx * 90}ms`);
+      el.style.setProperty('--h-delay', `${80 + idx * 55}ms`);
     });
 
     // Trigger load entrances on next animation frame
@@ -969,28 +969,23 @@
         }
       };
 
-      // Gently pre-warm visible section photos after initial load so scrolling hits decoded images
-      const warmQueue = observedPhotos.filter((img) => {
+      // Pre-warm lazy photos only within 450px of viewport (avoids initial PageSpeed network contention)
+      const warmObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              warmImg(entry.target);
+              warmObs.unobserve(entry.target);
+            }
+          });
+        },
+        { rootMargin: '450px 0px 450px 0px' }
+      );
+      observedPhotos.forEach((img) => {
         const card = img.closest('.work-card');
-        return !(card && card.hidden);
+        if (card && card.hidden) return;
+        warmObs.observe(img);
       });
-      const flushWarmBatch = () => {
-        if (!warmQueue.length) return;
-        const batch = warmQueue.splice(0, 4);
-        batch.forEach(warmImg);
-        if (warmQueue.length) {
-          if (typeof window.requestIdleCallback === 'function') {
-            window.requestIdleCallback(flushWarmBatch, { timeout: 600 });
-          } else {
-            window.setTimeout(flushWarmBatch, 180);
-          }
-        }
-      };
-      if (document.readyState === 'complete') {
-        window.setTimeout(flushWarmBatch, 150);
-      } else {
-        window.addEventListener('load', () => window.setTimeout(flushWarmBatch, 150), { once: true });
-      }
 
       const photoObs = new IntersectionObserver(
         (entries) => {
